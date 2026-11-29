@@ -1,0 +1,15 @@
+/* Amplituhedron brand layer: deep ink blues, cobalt and cyan with a warm vermilion accent. */
+:root {
+  --amp-abyss: #040B24; --amp-midnight: #0A1430; --amp-ink: #0F2A6B; --amp-ultramarine: #1437C8;
+  --amp-cobalt: #1F5BFF; --amp-azure: #4C8DFF; --amp-sky: #79B4F5; --amp-cyan: #22D3EE;
+  --amp-foam: #EAF6FF; --amp-vermilion: #E8513A; --amp-amber: #B98600; --amp-violet: #7C5CFF;
+}
+.sidebar-brand-text { font-weight: 800; letter-spacing: 0.02em; }
+h1 { background: linear-gradient(90deg, var(--amp-ultramarine), var(--amp-cobalt) 55%, var(--amp-cyan));
+     -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 800; }
+h2 { border-bottom: 2px solid color-mix(in srgb, var(--amp-cobalt) 25%, transparent); padding-bottom: 0.2em; }
+article img { border-radius: 10px; box-shadow: 0 6px 24px rgba(10, 20, 48, 0.18); }
+table.docutils th { background: color-mix(in srgb, var(--amp-cobalt) 12%, transparent); }
+.sd-card { border-radius: 12px; border: 1px solid color-mix(in srgb, var(--amp-cobalt) 30%, transparent); }
+.amp-status-theorem { color: var(--amp-ultramarine); font-weight: 700; }
+.amp-status-conjecture { color: var(--amp-vermilion); font-weight: 700; }

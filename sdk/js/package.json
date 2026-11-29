@@ -1,0 +1,29 @@
+{
+  "name": "amplituhedron-client",
+  "version": "0.1.0",
+  "description": "Zero-dependency client of the Amplituhedron REST API for Node 20+ and browsers.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./amplituhedron.js",
+  "module": "./amplituhedron.js",
+  "types": "./index.d.ts",
+  "files": [
+    "amplituhedron.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./amplituhedron.js",
+      "default": "./amplituhedron.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test"
+  }
+}

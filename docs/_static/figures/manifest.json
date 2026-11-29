@@ -1,0 +1,662 @@
+[
+  {
+    "id": "architecture_layers",
+    "title": "The sub-packages in six layers",
+    "caption": "The sub-packages of the library, grouped by role, with the number of public modules in each. The mathematical engines sit below the research tools and the interfaces.",
+    "alt": "Six stacked rows of labelled tiles, from Foundation at the bottom to Interfaces at the top.",
+    "module": "amplituhedron.viz.gallery.g01_overview",
+    "file": "architecture_layers.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "feature_tiles",
+    "title": "Catalogue features by category",
+    "caption": "Every feature in the catalogue of the library, grouped by category, with the number implemented. The counts are read from the catalogue when the figure is rendered.",
+    "alt": "Two rows of tiles, one per feature category, each with a count and a thin progress bar.",
+    "module": "amplituhedron.viz.gallery.g01_overview",
+    "file": "feature_tiles.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "hero",
+    "title": "Amplituhedron: a laboratory for positive geometry",
+    "caption": "Images Y = C Z of 1500 sampled totally positive matrices for n = 7, k = 2, m = 2, projected from four chart coordinates to two. The picture is a projection of a finite sample, not the amplituhedron itself.",
+    "alt": "The wordmark Amplituhedron on a dark blue gradient, beside a cloud of light points in a curved shape.",
+    "module": "amplituhedron.viz.gallery.g01_overview",
+    "file": "hero.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "module_map",
+    "title": "Modules per sub-package",
+    "caption": "The number of public modules in each sub-package, counted from the source tree. Every module has a test file of its own.",
+    "alt": "Horizontal bars, one per sub-package, sorted from largest to smallest, each labelled with its count.",
+    "module": "amplituhedron.viz.gallery.g01_overview",
+    "file": "module_map.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "pipeline",
+    "title": "From a positive matrix to an amplitude in four steps",
+    "caption": "The chain of constructions the library implements, drawn for k = 1 and m = 2, where the amplituhedron is a polygon: a positive matrix C, its image Y = C Z, the canonical form of the polygon, and the amplitude read from the form. Each step names the status of its results.",
+    "alt": "Four cards joined by arrows: a row of numbers, a pentagon with a point, a shaded pentagon, a formula.",
+    "module": "amplituhedron.viz.gallery.g01_overview",
+    "file": "pipeline.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "status_legend",
+    "title": "The seven status labels",
+    "caption": "Every result of the library carries one of seven labels that say how it was obtained. The meter shows the rank the library uses when results are combined: a combined result inherits the weakest label.",
+    "alt": "A table of seven rows: a meter of six pips, the name of a status label, its meaning and an example.",
+    "module": "amplituhedron.viz.gallery.g01_overview",
+    "file": "status_legend.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "float_vs_exact",
+    "title": "float64 minors against exact minors",
+    "caption": "The relative error of the float64 value of a minor that equals s exactly, as s decreases along a path to the boundary. The error grows like the machine epsilon divided by s, and reaches 1 when the float value is zero.",
+    "alt": "A rising line of points on logarithmic axes that follows a dashed guide and stops at relative error 1.",
+    "module": "amplituhedron.viz.gallery.g02_grassmannian",
+    "file": "float_vs_exact.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "matrix_heatmap",
+    "title": "A totally positive 3 x 6 matrix",
+    "caption": "The reduced echelon form of the moment-curve matrix with parameters 1 to 6. Three of its entries are negative, and all twenty of its maximal minors are positive: positivity is a property of the minors.",
+    "alt": "A heat map of a 3 by 6 matrix with signed integer entries, beside twenty bars for its positive minors.",
+    "module": "amplituhedron.viz.gallery.g02_grassmannian",
+    "file": "matrix_heatmap.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "minimal_test",
+    "title": "The minimal positivity test against all minors",
+    "caption": "The number of maximal minors of a k x n matrix, and the number of minors in the minimal test of total positivity, k(n - k) + 1, for k = 2, 3, 4. The vertical axis is logarithmic.",
+    "alt": "Three panels, each with a steep curve for all minors and a nearly flat curve for the minimal test.",
+    "module": "amplituhedron.viz.gallery.g02_grassmannian",
+    "file": "minimal_test.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "minor_signs",
+    "title": "Signs of the maximal minors, inside and on the boundary",
+    "caption": "The ten maximal minors of two points of the positive Grassmannian Gr(2, 5). In the interior every minor is positive. On a boundary cell some minors vanish, and no minor changes sign.",
+    "alt": "Two rows of ten tiles, each naming a minor with a plus sign or a zero; the second row has two zeros.",
+    "module": "amplituhedron.viz.gallery.g02_grassmannian",
+    "file": "minor_signs.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "moment_curve",
+    "title": "The moment curve",
+    "caption": "The curve t -> (t, t^2, t^3) with six sample points. Any points on it, taken in order, are positive external data: every ordered maximal minor is a Vandermonde determinant.",
+    "alt": "A rising space curve in three dimensions with six numbered points and thin lines to the base plane.",
+    "module": "amplituhedron.viz.gallery.g02_grassmannian",
+    "file": "moment_curve.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "positivity_margin",
+    "title": "Distance to the boundary along a path",
+    "caption": "The smallest non-zero scaled minor of a 2 x 4 matrix whose minor on columns 3 and 4 equals s, for s from 1 down to 1/4096. The values are exact; the margin falls in proportion to s.",
+    "alt": "A straight falling line on logarithmic axes, with one marked point for each of thirteen values of s.",
+    "module": "amplituhedron.viz.gallery.g02_grassmannian",
+    "file": "positivity_margin.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "bridge_ladder",
+    "title": "Bridges of the top cell of Gr(2, 4)",
+    "caption": "The bridge decomposition of the top cell of Gr(2, 4). Each of the four bridges adds one positive coordinate and raises the dimension by one, from a point cell to the top cell.",
+    "alt": "Four vertical strands joined by four horizontal bars, beside a list of permutations and a matrix.",
+    "module": "amplituhedron.viz.gallery.g03_positroids",
+    "file": "bridge_ladder.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "cell_counts",
+    "title": "Cells of three positive Grassmannians by dimension",
+    "caption": "The f-vectors of the positive Grassmannians Gr(2, 4), Gr(2, 5) and Gr(3, 6): the number of positroid cells of each dimension. Each has a single top cell, and its alternating sum is 1.",
+    "alt": "Three bar charts of cell counts against dimension, each bar labelled with its count.",
+    "module": "amplituhedron.viz.gallery.g03_positroids",
+    "file": "cell_counts.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "chord_diagrams",
+    "title": "Chord diagrams of four cells",
+    "caption": "Four positroid cells of Gr(2, 5) drawn as chord diagrams of their bounded affine permutations: an arrow from i to f(i). A hollow circle marks a loop and a hollow square a coloop.",
+    "alt": "Four circles with five numbered points each and curved arrows between the points.",
+    "module": "amplituhedron.viz.gallery.g03_positroids",
+    "file": "chord_diagrams.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "hasse_gr24",
+    "title": "The closure poset of Gr(2, 4)",
+    "caption": "The 33 positroid cells of the positive Grassmannian Gr(2, 4), in rows by dimension, with a line for each codimension-one boundary. The poset is Eulerian.",
+    "alt": "A Hasse diagram with five rows of dots joined by lines, one dot at the top and six at the bottom.",
+    "module": "amplituhedron.viz.gallery.g03_positroids",
+    "file": "hasse_gr24.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "le_diagrams",
+    "title": "All Le-diagrams of Gr(2, 4)",
+    "caption": "The 33 Le-diagrams that fit in a 2 x 2 box, one for each positroid cell of Gr(2, 4), grouped by the dimension of the cell. The number of ones in a diagram is the dimension.",
+    "alt": "Five rows of small box diagrams filled with ones and zeros, from one diagram at the top to six below.",
+    "module": "amplituhedron.viz.gallery.g03_positroids",
+    "file": "le_diagrams.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "necklace",
+    "title": "A Grassmann necklace",
+    "caption": "The Grassmann necklace of a six-dimensional positroid cell of Gr(3, 6): six subsets placed around a circle. Going from position i to the next, the element i is removed and one element is added.",
+    "alt": "A circle with six numbered positions, a three-element set beside each, and a short label on each arc.",
+    "module": "amplituhedron.viz.gallery.g03_positroids",
+    "file": "necklace.png",
+    "width": 1400,
+    "height": 1400
+  },
+  {
+    "id": "boundary_poset_slice",
+    "title": "The top cell of Gr(2, 4) and its boundaries",
+    "caption": "The top cell of Gr(2, 4) with its four boundaries of codimension one, each drawn as a plabic graph. On each boundary exactly one of the six Plucker coordinates vanishes, and it is a consecutive one.",
+    "alt": "One disk with a graph at the top, joined by four lines to four smaller disks below it.",
+    "module": "amplituhedron.viz.gallery.g04_plabic",
+    "file": "boundary_poset_slice.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "face_labels36",
+    "title": "Face labels of the top cell of Gr(3, 6)",
+    "caption": "The plabic graph of the top cell of Gr(3, 6) with its ten face labels. The six faces on the boundary carry the cyclic intervals of the Grassmann necklace; the four inner faces complete a cluster of ten Plucker coordinates.",
+    "alt": "A disk with six numbered boundary points, twelve vertices and a three-digit label in each of ten faces.",
+    "module": "amplituhedron.viz.gallery.g04_plabic",
+    "file": "face_labels36.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "plabic_gallery",
+    "title": "Plabic graphs of six cells of Gr(2, 5)",
+    "caption": "Reduced plabic graphs of six positroid cells of Gr(2, 5), from the top cell of dimension 6 down to a cell of dimension 2. A lower cell has fewer faces; a loop or a coloop appears as a single vertex hanging from the boundary.",
+    "alt": "Six disks in two rows, each with five numbered boundary points and a small graph of white and black vertices, with a short description beside each.",
+    "module": "amplituhedron.viz.gallery.g04_plabic",
+    "file": "plabic_gallery.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "plabic_top24",
+    "title": "Plabic graph of the top cell of Gr(2, 4)",
+    "caption": "The reduced plabic graph of the top cell of the positive Grassmannian Gr(2, 4), built from its bridge decomposition. It has five faces, one more than the dimension of the cell, and each face carries a Plucker coordinate.",
+    "alt": "A disk with four numbered boundary points joined to a square of two white and two black vertices, with a two-digit label in each of the five faces.",
+    "module": "amplituhedron.viz.gallery.g04_plabic",
+    "file": "plabic_top24.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "square_move",
+    "title": "A square move on a plabic graph",
+    "caption": "A square move on the plabic graph of the top cell of Gr(2, 4): the colours of the four vertices of the square face are exchanged, and the label of that face changes from 24 to 13. The trip permutation stays the same.",
+    "alt": "Two disks side by side with the same graph and opposite vertex colours, joined by an arrow; the label of the central face differs.",
+    "module": "amplituhedron.viz.gallery.g04_plabic",
+    "file": "square_move.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "trips",
+    "title": "Trips through a plabic graph",
+    "caption": "The four trips through the plabic graph of the top cell of Gr(2, 4), one in each panel. A trip starts at a boundary point, turns left at every white vertex and right at every black vertex, and ends at the image of its starting point under the permutation.",
+    "alt": "Four copies of one graph in a disk, each with a different highlighted path between two boundary points.",
+    "module": "amplituhedron.viz.gallery.g04_plabic",
+    "file": "trips.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "cloud_projection",
+    "title": "Two projections of a point cloud of the amplituhedron",
+    "caption": "Six hundred sampled points of the four-dimensional amplituhedron with n = 6, k = 2, m = 2, shown in two different two-dimensional projections. Both pictures are shadows: they can hide holes and make distant points overlap.",
+    "alt": "Two scatter plots of the same six hundred points with different shapes.",
+    "module": "amplituhedron.viz.gallery.g05_amplituhedron",
+    "file": "cloud_projection.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "cyclic_polytope",
+    "title": "A cyclic polytope in three dimensions",
+    "caption": "The k = 1, m = 3 amplituhedron with six points is a cyclic polytope: the convex hull of six points on the moment curve. It has 12 edges and 8 triangular facets, given by Gale's evenness condition.",
+    "alt": "A three-dimensional solid with six numbered corners on a curve and eight translucent triangular faces.",
+    "module": "amplituhedron.viz.gallery.g05_amplituhedron",
+    "file": "cyclic_polytope.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "degeneration",
+    "title": "Boundary brackets along a collinear limit",
+    "caption": "The five boundary brackets of a fixed point of the amplituhedron with n = 5, k = 2, m = 2 while the external point 3 slides onto point 2. Only the bracket of Y with 2 and 3 tends to zero, in proportion to the parameter t; the other four stay finite.",
+    "alt": "A plot with logarithmic axes: one straight line falling to the lower left and four nearly level lines.",
+    "module": "amplituhedron.viz.gallery.g05_amplituhedron",
+    "file": "degeneration.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "kermit_coverage",
+    "title": "Sampled points coloured by kermit cell",
+    "caption": "Six hundred sampled points of the amplituhedron with n = 6, k = 2, m = 2, each coloured by the kermit cell that contains it. Every point lies in exactly one of the six cells, as a triangulation requires; in the projection the cells overlap.",
+    "alt": "A scatter plot in six colours with a label on each group, beside a bar chart of six counts.",
+    "module": "amplituhedron.viz.gallery.g05_amplituhedron",
+    "file": "kermit_coverage.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "polygon_fan",
+    "title": "The k = 1, m = 2 amplituhedron is a polygon",
+    "caption": "The amplituhedron for k = 1 and m = 2 with five points is a convex pentagon. A fan of three triangles from vertex 1 tiles it; the exact areas of the triangles add up to the area of the pentagon, and a fan from another vertex gives the same total.",
+    "alt": "A pentagon with numbered corners, cut into three shaded triangles by two diagonals from corner 1.",
+    "module": "amplituhedron.viz.gallery.g05_amplituhedron",
+    "file": "polygon_fan.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "sign_flips",
+    "title": "Sign flips decide membership for m = 2",
+    "caption": "The sequence of brackets of Y with 1 and i, for i from 2 to 6, for a point inside the amplituhedron with n = 6, k = 2, m = 2 and for a point outside it. Inside, the sequence changes sign exactly twice; outside it changes sign once.",
+    "alt": "Two bar charts with five signed bars each; the left one changes sign twice and the right one once.",
+    "module": "amplituhedron.viz.gallery.g05_amplituhedron",
+    "file": "sign_flips.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "adjoint_curve",
+    "title": "The adjoint curve of a pentagon",
+    "caption": "The numerator of the canonical function of a pentagon is its adjoint, a polynomial of degree two. Its zero set is the conic through the five points where the lines of non-adjacent edges meet. The conic stays outside the pentagon.",
+    "alt": "A pentagon with its five edge lines extended, five marked crossing points and an ellipse through them.",
+    "module": "amplituhedron.viz.gallery.g06_forms",
+    "file": "adjoint_curve.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "form_heatmap",
+    "title": "Canonical function of a pentagon",
+    "caption": "The canonical function of a convex pentagon on a logarithmic colour scale. It is positive everywhere inside and grows without bound towards each of the five edges, where the canonical form has its simple poles.",
+    "alt": "A pentagon filled with a colour gradient that is light in the middle and dark along the edges.",
+    "module": "amplituhedron.viz.gallery.g06_forms",
+    "file": "form_heatmap.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "independence",
+    "title": "Two triangulations with equal sums",
+    "caption": "The canonical function of a pentagon at one interior point, computed from two different fan triangulations. The terms differ and some are negative, but both sums are the same exact rational number.",
+    "alt": "Two rows, each with a small triangulated pentagon and three horizontal bars that end at the same line.",
+    "module": "amplituhedron.viz.gallery.g06_forms",
+    "file": "independence.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "positivity_profile",
+    "title": "The canonical function along a line",
+    "caption": "The canonical function of a pentagon along a horizontal line. Between the two edges that the line crosses, inside the pentagon, the function is positive. It has a simple pole at each edge line and changes sign there; outside the pentagon its sign is not controlled.",
+    "alt": "A curve with four vertical gaps; the stretch between the two middle gaps is shaded and lies above zero.",
+    "module": "amplituhedron.viz.gallery.g06_forms",
+    "file": "positivity_profile.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "residues",
+    "title": "Residues of the canonical form of a triangle",
+    "caption": "The canonical form of a triangle has a simple pole on each edge. Its residue on an edge is the canonical form of that edge, an interval, and the residues of that form at the two ends of the edge are plus one and minus one.",
+    "alt": "A triangle with a formula beside each edge and the numbers plus one and minus one at each corner.",
+    "module": "amplituhedron.viz.gallery.g06_forms",
+    "file": "residues.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "spurious_poles",
+    "title": "Spurious poles of a fan triangulation",
+    "caption": "The three terms of the fan triangulation of a pentagon from vertex 1, along a vertical line that crosses the two chords of the fan. Each term has a pole on a chord; the poles cancel in the sum, which stays finite and positive.",
+    "alt": "A pentagon with two dashed chords beside a plot of three curves with gaps and one smooth curve.",
+    "module": "amplituhedron.viz.gallery.g06_forms",
+    "file": "spurious_poles.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "cross_ratios",
+    "title": "Hexagon cross-ratios of positive kinematics",
+    "caption": "The three dual-conformal cross-ratios u, v, w of six hundred sampled positive configurations of six momentum twistors. Every sample lies in the unit cube, and in every sample the three cross-ratios add up to less than one.",
+    "alt": "A scatter plot filling a triangle below a dashed diagonal line, coloured by a third quantity.",
+    "module": "amplituhedron.viz.gallery.g07_physics",
+    "file": "cross_ratios.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "one_loop_slice",
+    "title": "A slice of the one-loop MHV integrand",
+    "caption": "The five-point one-loop MHV integrand on a plane of lines AB through three lines inside the one-loop amplituhedron. Colour shows the logarithm of the integrand where the line is inside; there it is positive at every grid point, and it grows towards the boundary.",
+    "alt": "An irregular coloured region on a blank background, light in the middle and dark along its border, with three marked points.",
+    "module": "amplituhedron.viz.gallery.g07_physics",
+    "file": "one_loop_slice.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "pt_vs_bg",
+    "title": "Parke-Taylor against Berends-Giele",
+    "caption": "The MHV gluon amplitude at forty random kinematic points with four to eight particles, computed in two independent ways: the closed Parke-Taylor formula and the Berends-Giele recursion. In exact rational arithmetic the two values are equal at every point.",
+    "alt": "A scatter plot with logarithmic axes whose points all lie on the diagonal, in five shades by particle number.",
+    "module": "amplituhedron.viz.gallery.g07_physics",
+    "file": "pt_vs_bg.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "r_invariants",
+    "title": "R-invariants of the seven-point NMHV tree",
+    "caption": "The seven-point NMHV tree amplitude as a sum of six R-invariants, written with reference label 1 and with reference label 2. The individual terms differ in size and sign, and both sums give the same exact value.",
+    "alt": "Two panels of six horizontal bars that start where the previous bar ends; both end at the same line.",
+    "module": "amplituhedron.viz.gallery.g07_physics",
+    "file": "r_invariants.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "soft_limit",
+    "title": "Convergence of the soft limit",
+    "caption": "The relative error of the soft theorem for a six-gluon NMHV amplitude as one gluon becomes soft, for three random kinematic configurations. The amplitude approaches the soft factor times the five-gluon amplitude; the error falls as a power of the soft scale.",
+    "alt": "Three straight falling lines on logarithmic axes, with a dashed guide line of the same slope.",
+    "module": "amplituhedron.viz.gallery.g07_physics",
+    "file": "soft_limit.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "twistors",
+    "title": "A positive configuration of momentum twistors",
+    "caption": "Eight momentum twistors on the moment curve, drawn in two coordinate projections. The configuration is positive: all 70 ordered four-brackets are positive, which is the positivity of external data that the amplituhedron requires.",
+    "alt": "Two plots of eight numbered points joined in order, one on a parabola and one on a steeper curve.",
+    "module": "amplituhedron.viz.gallery.g07_physics",
+    "file": "twistors.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "associahedron",
+    "title": "The exchange graph of Gr(2, 6)",
+    "caption": "The fourteen clusters of the Grassmannian Gr(2, 6), drawn as the fourteen triangulations of a hexagon. Two clusters are joined when they differ by the flip of one diagonal. The graph is the skeleton of the three-dimensional associahedron, flattened onto the page.",
+    "alt": "A planar graph whose fourteen nodes are small hexagons, each cut into triangles by three diagonals.",
+    "module": "amplituhedron.viz.gallery.g08_integrals_clusters",
+    "file": "associahedron.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "box_function",
+    "title": "The Davydychev-Usyukina box function",
+    "caption": "The box function of two variables on a logarithmic grid, from its closed form in dilogarithms. At the marked point the closed form and a direct numerical integration agree to fifty digits. The blank band is where this closed form is not used.",
+    "alt": "A heat map on logarithmic axes with a curved blank band from the upper left to the lower right.",
+    "module": "amplituhedron.viz.gallery.g08_integrals_clusters",
+    "file": "box_function.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "five_term",
+    "title": "The five-term identity at increasing precision",
+    "caption": "The largest residual of the five-term identity of the Rogers dilogarithm over 25 points of the unit square, for working precisions from 15 to 120 digits. The residual stays at the size of the last digit carried, which is what an identity should show.",
+    "alt": "Points falling along a straight dashed line on a logarithmic vertical axis.",
+    "module": "amplituhedron.viz.gallery.g08_integrals_clusters",
+    "file": "five_term.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "landau",
+    "title": "Landau polynomial of the bubble",
+    "caption": "The leading Landau polynomial of the one-loop bubble with masses 1 and 2 as a function of the squared momentum s. It vanishes at s = 1 and s = 9. Only at s = 9, the normal threshold, are both Feynman parameters positive.",
+    "alt": "A downward parabola crossing zero at two marked points, one hollow and one filled.",
+    "module": "amplituhedron.viz.gallery.g08_integrals_clusters",
+    "file": "landau.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "pentagon",
+    "title": "The exchange pentagon of Gr(2, 5)",
+    "caption": "The five clusters of the Grassmannian Gr(2, 5), drawn as the five triangulations of a pentagon and joined in a cycle by flips. Each flip exchanges one Plucker coordinate for another through a three-term Plucker relation.",
+    "alt": "Five pentagons, each with two diagonals, arranged in a ring and joined by five labelled lines.",
+    "module": "amplituhedron.viz.gallery.g08_integrals_clusters",
+    "file": "pentagon.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "quiver_gr36",
+    "title": "The rectangles quiver of Gr(3, 6)",
+    "caption": "The initial seed of the cluster algebra of the Grassmannian Gr(3, 6): ten Plucker coordinates labelled by rectangles, joined by the arrows of the quiver. Four vertices can be mutated and six are frozen.",
+    "alt": "A three by three grid of labelled nodes and one extra node, joined by arrows; four nodes are round and six are square.",
+    "module": "amplituhedron.viz.gallery.g08_integrals_clusters",
+    "file": "quiver_gr36.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "certification",
+    "title": "Interval certification against input uncertainty",
+    "caption": "The number of sampled positive matrices, out of forty, whose positivity is certified by interval arithmetic when every entry is known only to a given relative error. All forty are positive in exact arithmetic; with growing uncertainty fewer can be certified and the rest are reported as undecided.",
+    "alt": "A stack of two-coloured bars: the lower part shrinks from the full height to nothing from left to right.",
+    "module": "amplituhedron.viz.gallery.g09_numerics",
+    "file": "certification.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "conditioning",
+    "title": "Condition numbers of Hilbert matrices",
+    "caption": "The condition number of the Hilbert matrix of size 2 to 14 on a logarithmic axis, computed with fifty digits. It grows by a constant factor for every extra row and passes the reciprocal of the double-precision unit roundoff at size 12.",
+    "alt": "A straight rising line of points on a logarithmic axis, crossing a dashed horizontal line near its end.",
+    "module": "amplituhedron.viz.gallery.g09_numerics",
+    "file": "conditioning.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "crossval",
+    "title": "Independent determinant algorithms compared",
+    "caption": "Four determinant algorithms applied to integer Hilbert matrices of size 4 to 10. The two exact methods and the 50-digit method agree throughout. The double-precision method drifts away and leaves the tolerance of the comparison, which the cross-validation reports.",
+    "alt": "Two plots: one line rising across a dashed tolerance line, and four lines of running times.",
+    "module": "amplituhedron.viz.gallery.g09_numerics",
+    "file": "crossval.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "parallel",
+    "title": "Serial against parallel wall time",
+    "caption": "Wall time of a seeded sweep of exact computations run serially and with a pool of worker processes, for four numbers of tasks. Each task receives its own seed, so the parallel results are identical to the serial ones.",
+    "alt": "Four pairs of bars of increasing height, one pair for each number of tasks.",
+    "module": "amplituhedron.viz.gallery.g09_numerics",
+    "file": "parallel.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "precision_sweep",
+    "title": "Error against working precision for Hilbert determinants",
+    "caption": "The relative error of the determinant of the Hilbert matrix of size 6, 8, 10 and 12 at working precisions from 10 to 60 decimal digits, against the exact rational value. Each extra row costs about one and a half digits of accuracy.",
+    "alt": "Four parallel falling lines on a logarithmic vertical axis, the lines for larger matrices higher up.",
+    "module": "amplituhedron.viz.gallery.g09_numerics",
+    "file": "precision_sweep.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "scaling",
+    "title": "Runtime scaling of batched minors",
+    "caption": "Wall time of computing all maximal minors of one hundred 3 by n matrices in one batched call, for n from 8 to 24, with a fitted power law. The number of minors, which grows like the cube of n, is drawn for comparison.",
+    "alt": "Two rising lines of points on logarithmic axes, one for measured time and one for a count.",
+    "module": "amplituhedron.viz.gallery.g09_numerics",
+    "file": "scaling.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "ai_architecture",
+    "title": "The assistant layer",
+    "caption": "The assistant layer from the provider to the user: five providers behind one client, twenty-three tools that call the exact engines, guardrails that grade every answer, and sixty-six assistant features built on top.",
+    "alt": "Five horizontal bands of labelled tiles stacked from providers at the top to features at the bottom.",
+    "module": "amplituhedron.viz.gallery.g10_research_ai",
+    "file": "ai_architecture.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "conjecture_lifecycle",
+    "title": "Life cycle of a conjecture",
+    "caption": "The four states of a conjecture in the conjecture notebook and the moves between them: open, supported by a test, refuted by a counterexample, or proved elsewhere with a reference. Three conjectures taken through the notebook are listed with the path each followed.",
+    "alt": "Four labelled boxes joined by arrows above a list of three statements with their paths.",
+    "module": "amplituhedron.viz.gallery.g10_research_ai",
+    "file": "conjecture_lifecycle.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "guardrail_flow",
+    "title": "Verification-first guardrails",
+    "caption": "How an assistant answer is graded: the model may call tools, the tools compute exactly, and the answer is labelled verified only when every number in it was returned by a tool in the same exchange. Three scripted conversations show the outcome, including a correct answer that stays unverified.",
+    "alt": "A row of five boxes joined by arrows above a table of three example answers with their labels.",
+    "module": "amplituhedron.viz.gallery.g10_research_ai",
+    "file": "guardrail_flow.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "registry_timeline",
+    "title": "Experiments in a registry over time",
+    "caption": "Eleven experiments of three kinds run one after the other and stored in a registry, drawn as bars on a time axis. Each record keeps its configuration, seed, outputs, environment and duration, so it can be run again and compared.",
+    "alt": "Eleven labelled rows, each with one short horizontal bar placed along a time axis, in three colours.",
+    "module": "amplituhedron.viz.gallery.g10_research_ai",
+    "file": "registry_timeline.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "sdk_surfaces",
+    "title": "Five interfaces to one library",
+    "caption": "The same question, the number of cells of Gr(2, 5), asked through the Python SDK, the command line, the REST interface and the tool registry served over MCP. Each returns 131. The JavaScript client calls the REST route.",
+    "alt": "Five cards, each with the name of an interface, an example call and the answer it returned.",
+    "module": "amplituhedron.viz.gallery.g10_research_ai",
+    "file": "sdk_surfaces.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "sweep_heatmap",
+    "title": "A parameter sweep as a heat map",
+    "caption": "The number of positroid cells of the positive Grassmannian Gr(k, n) for k from 1 to 3 and n from 4 to 8, from a sweep of fifteen stored experiments. Colour shows the logarithm of the count and each tile carries the exact number.",
+    "alt": "A grid of three rows and five columns of tiles, darker towards the lower right, with a number in each.",
+    "module": "amplituhedron.viz.gallery.g10_research_ai",
+    "file": "sweep_heatmap.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "divider",
+    "title": "A section divider",
+    "caption": "A thin wave in the colours of the brand gradient on a transparent background, used between the sections of the README.",
+    "alt": "A thin horizontal wave that runs from dark blue through bright blue to cyan.",
+    "module": "amplituhedron.viz.gallery.g11_readme",
+    "file": "divider.png",
+    "width": 3200,
+    "height": 180
+  },
+  {
+    "id": "engines_grid",
+    "title": "Eight engines, one plot each",
+    "caption": "Eight small plots, one for each mathematical engine of the library and drawn from that engine's own results: minors, a closure poset, sampled points of an amplituhedron, a canonical form, cross-ratios, the box function, an exchange graph and a precision sweep.",
+    "alt": "A grid of two rows and four columns of small plots, each with a name and a short description below.",
+    "module": "amplituhedron.viz.gallery.g11_readme",
+    "file": "engines_grid.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "hero_light",
+    "title": "Amplituhedron on a light surface",
+    "caption": "The hero banner on the light surface: images Y = C Z of 1500 sampled totally positive matrices for n = 7, k = 2, m = 2, projected from four chart coordinates to two, beside the name of the project.",
+    "alt": "The wordmark Amplituhedron in dark blue on a pale background, beside a cloud of blue points.",
+    "module": "amplituhedron.viz.gallery.g11_readme",
+    "file": "hero_light.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "notebook_mosaic",
+    "title": "A mosaic of the research notebooks",
+    "caption": "Twelve small plots on the topics of twelve of the research notebooks, each computed by the library calls that the notebook uses. The number in the corner of a tile is the number of its notebook.",
+    "alt": "A mosaic of three rows and four columns of small plots, each with a two-digit number in its corner.",
+    "module": "amplituhedron.viz.gallery.g11_readme",
+    "file": "notebook_mosaic.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "palette_strip",
+    "title": "The brand palette and the chart palettes",
+    "caption": "The eleven named colours of the brand palette and the palettes used in charts: six categorical colours for light and for dark surfaces, a sequential ramp of one hue and a diverging ramp with a neutral midpoint.",
+    "alt": "Three rows of labelled colour swatches with their hexadecimal codes.",
+    "module": "amplituhedron.viz.gallery.g11_readme",
+    "file": "palette_strip.png",
+    "width": 2400,
+    "height": 1350
+  },
+  {
+    "id": "stats_strip",
+    "title": "Key numbers of the project",
+    "caption": "Five numbers counted from the repository when the figure was rendered: public modules, test functions, catalogue features implemented, research notebooks and gallery figures.",
+    "alt": "A wide strip with five large numbers, each above a short label.",
+    "module": "amplituhedron.viz.gallery.g11_readme",
+    "file": "stats_strip.png",
+    "width": 3200,
+    "height": 520
+  }
+]

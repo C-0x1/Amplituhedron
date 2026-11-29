@@ -1,0 +1,789 @@
+{
+  "components": {
+    "schemas": {
+      "AmplitudeIn": {
+        "description": "Random rational kinematics for n particles, and the MHV amplitude with negative helicities i, j.",
+        "properties": {
+          "i": {
+            "minimum": 1.0,
+            "title": "I",
+            "type": "integer"
+          },
+          "j": {
+            "minimum": 1.0,
+            "title": "J",
+            "type": "integer"
+          },
+          "n": {
+            "maximum": 12.0,
+            "minimum": 4.0,
+            "title": "N",
+            "type": "integer"
+          },
+          "seed": {
+            "default": 0,
+            "minimum": 0.0,
+            "title": "Seed",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "n",
+          "i",
+          "j"
+        ],
+        "title": "AmplitudeIn",
+        "type": "object"
+      },
+      "ApiResult": {
+        "description": "The envelope of a successful response.",
+        "properties": {
+          "ok": {
+            "default": true,
+            "title": "Ok",
+            "type": "boolean"
+          },
+          "references": {
+            "items": {
+              "type": "string"
+            },
+            "title": "References",
+            "type": "array"
+          },
+          "result": {
+            "title": "Result"
+          },
+          "status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The status label of the result.",
+            "title": "Status"
+          }
+        },
+        "title": "ApiResult",
+        "type": "object"
+      },
+      "AskIn": {
+        "description": "A question in plain words for the laboratory assistant.",
+        "properties": {
+          "max_steps": {
+            "default": 8,
+            "description": "Most model requests in the agent loop.",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Max Steps",
+            "type": "integer"
+          },
+          "question": {
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Question",
+            "type": "string"
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "title": "AskIn",
+        "type": "object"
+      },
+      "FormIn": {
+        "description": "Vertices of a convex polygon, counter-clockwise, and the point at which to evaluate.",
+        "properties": {
+          "at": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "title": "At",
+            "type": "array"
+          },
+          "points": {
+            "items": {
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "string"
+                  }
+                ]
+              },
+              "type": "array"
+            },
+            "maxItems": 64,
+            "minItems": 3,
+            "title": "Points",
+            "type": "array"
+          }
+        },
+        "required": [
+          "points",
+          "at"
+        ],
+        "title": "FormIn",
+        "type": "object"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "title": "Detail",
+            "type": "array"
+          }
+        },
+        "title": "HTTPValidationError",
+        "type": "object"
+      },
+      "MatrixIn": {
+        "description": "A rectangular matrix of exact entries: integers or ``\"p/q\"`` strings.",
+        "properties": {
+          "rows": {
+            "description": "Rows of entries, for example [[1, 0], [\"-1/2\", 3]].",
+            "items": {
+              "items": {
+                "anyOf": [
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "string"
+                  }
+                ]
+              },
+              "type": "array"
+            },
+            "maxItems": 64,
+            "minItems": 1,
+            "title": "Rows",
+            "type": "array"
+          }
+        },
+        "required": [
+          "rows"
+        ],
+        "title": "MatrixIn",
+        "type": "object"
+      },
+      "MembershipIn": {
+        "description": "A point Y of the k x (k+m) matrices, and optional external data Z of size n x (k+m).",
+        "properties": {
+          "Y": {
+            "$ref": "#/components/schemas/MatrixIn"
+          },
+          "Z": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MatrixIn"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "k": {
+            "description": "Rank k.",
+            "minimum": 1.0,
+            "title": "K",
+            "type": "integer"
+          },
+          "m": {
+            "default": 2,
+            "description": "Parameter m; 2 and 4 are the usual choices.",
+            "minimum": 1.0,
+            "title": "M",
+            "type": "integer"
+          },
+          "n": {
+            "description": "Number of external points n.",
+            "minimum": 4.0,
+            "title": "N",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "n",
+          "k",
+          "Y"
+        ],
+        "title": "MembershipIn",
+        "type": "object"
+      },
+      "ValidationError": {
+        "properties": {
+          "ctx": {
+            "title": "Context",
+            "type": "object"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "title": "Location",
+            "type": "array"
+          },
+          "msg": {
+            "title": "Message",
+            "type": "string"
+          },
+          "type": {
+            "title": "Error Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "description": "Exact positive-geometry computations, experiments and the laboratory assistant.",
+    "title": "Amplituhedron API",
+    "version": "0.1.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/health": {
+      "get": {
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Liveness check",
+        "tags": [
+          "health"
+        ]
+      }
+    },
+    "/v1/ai/ask": {
+      "post": {
+        "operationId": "ask_v1_ai_ask_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AskIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Ask",
+        "tags": [
+          "assistant"
+        ]
+      }
+    },
+    "/v1/ai/models": {
+      "get": {
+        "operationId": "models_v1_ai_models_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Models",
+        "tags": [
+          "assistant"
+        ]
+      }
+    },
+    "/v1/ai/tools": {
+      "get": {
+        "operationId": "tools_v1_ai_tools_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Tools",
+        "tags": [
+          "assistant"
+        ]
+      }
+    },
+    "/v1/amplitudes/mhv": {
+      "post": {
+        "operationId": "mhv_v1_amplitudes_mhv_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AmplitudeIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Mhv",
+        "tags": [
+          "amplitudes"
+        ]
+      }
+    },
+    "/v1/benchmarks": {
+      "get": {
+        "operationId": "benchmarks_v1_benchmarks_get",
+        "parameters": [
+          {
+            "description": "Recompute the benchmark with this key.",
+            "in": "query",
+            "name": "key",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Recompute the benchmark with this key.",
+              "title": "Key"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Benchmarks",
+        "tags": [
+          "benchmarks"
+        ]
+      }
+    },
+    "/v1/cells/count": {
+      "get": {
+        "operationId": "cells_count_v1_cells_count_get",
+        "parameters": [
+          {
+            "description": "Rank k.",
+            "in": "query",
+            "name": "k",
+            "required": true,
+            "schema": {
+              "description": "Rank k.",
+              "minimum": 1,
+              "title": "K",
+              "type": "integer"
+            }
+          },
+          {
+            "description": "Number of columns n.",
+            "in": "query",
+            "name": "n",
+            "required": true,
+            "schema": {
+              "description": "Number of columns n.",
+              "minimum": 1,
+              "title": "N",
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Cells Count",
+        "tags": [
+          "positroids"
+        ]
+      }
+    },
+    "/v1/cells/of-matrix": {
+      "post": {
+        "operationId": "cell_of_matrix_v1_cells_of_matrix_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatrixIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Cell Of Matrix",
+        "tags": [
+          "positroids"
+        ]
+      }
+    },
+    "/v1/features": {
+      "get": {
+        "operationId": "features_v1_features_get",
+        "parameters": [
+          {
+            "description": "Feature kind.",
+            "in": "query",
+            "name": "kind",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "pattern": "^(core|research|ai)$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Feature kind.",
+              "title": "Kind"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "The feature catalogue",
+        "tags": [
+          "health"
+        ]
+      }
+    },
+    "/v1/forms/polygon": {
+      "post": {
+        "operationId": "polygon_v1_forms_polygon_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FormIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Polygon",
+        "tags": [
+          "forms"
+        ]
+      }
+    },
+    "/v1/grassmannian/classify": {
+      "post": {
+        "operationId": "classify_v1_grassmannian_classify_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatrixIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Classify",
+        "tags": [
+          "grassmannian"
+        ]
+      }
+    },
+    "/v1/grassmannian/minors": {
+      "post": {
+        "operationId": "minors_v1_grassmannian_minors_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MatrixIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Minors",
+        "tags": [
+          "grassmannian"
+        ]
+      }
+    },
+    "/v1/tree/membership": {
+      "post": {
+        "operationId": "membership_v1_tree_membership_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MembershipIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Membership",
+        "tags": [
+          "amplituhedron"
+        ]
+      }
+    }
+  }
+}

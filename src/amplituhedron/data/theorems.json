@@ -1,0 +1,378 @@
+[
+ {
+  "id": "def.positive-grassmannian",
+  "kind": "definition",
+  "name": "Totally non-negative Grassmannian",
+  "statement": "The set of points of Gr(k,n) whose Pluecker coordinates are all non-negative up to a common sign.",
+  "conditions": "k <= n",
+  "status": "theorem",
+  "references": [
+   "Postnikov2006"
+  ],
+  "implemented_by": [
+   "amplituhedron.grassmannian.positivity.classify"
+  ]
+ },
+ {
+  "id": "def.positroid-cell",
+  "kind": "definition",
+  "name": "Positroid cell",
+  "statement": "The set of points of the totally non-negative Grassmannian with a prescribed set of non-vanishing Pluecker coordinates.",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "Postnikov2006"
+  ],
+  "implemented_by": [
+   "amplituhedron.positroids.from_matrix.cell_of"
+  ]
+ },
+ {
+  "id": "def.necklace",
+  "kind": "definition",
+  "name": "Grassmann necklace",
+  "statement": "The sequence I_1..I_n of lexicographically minimal bases for the n cyclic shifts of the order on [n].",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "Postnikov2006",
+   "Oh2011"
+  ],
+  "implemented_by": [
+   "amplituhedron.positroids.necklace.necklace_from_bases"
+  ]
+ },
+ {
+  "id": "def.amplituhedron",
+  "kind": "definition",
+  "name": "Tree amplituhedron",
+  "statement": "The image of the totally non-negative Grassmannian Gr(k,n) under C -> C Z for an n x (k+m) matrix Z with positive maximal minors.",
+  "conditions": "n >= k + m",
+  "status": "theorem",
+  "references": [
+   "ArkaniHamedTrnka2014"
+  ],
+  "implemented_by": [
+   "amplituhedron.tree.mapping.amplituhedron_map"
+  ]
+ },
+ {
+  "id": "def.canonical-form",
+  "kind": "definition",
+  "name": "Canonical form",
+  "statement": "The unique top form of a positive geometry with logarithmic singularities on the boundary whose residues are the canonical forms of the boundary components.",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "ArkaniHamedBaiLam2017"
+  ],
+  "implemented_by": [
+   "amplituhedron.forms.polytope.canonical_form"
+  ]
+ },
+ {
+  "id": "thm.cells",
+  "kind": "theorem",
+  "name": "Cell decomposition",
+  "statement": "Positroid cells are open balls; they are in bijection with decorated permutations, Grassmann necklaces, Le-diagrams and move-classes of reduced plabic graphs.",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "Postnikov2006"
+  ],
+  "implemented_by": [
+   "amplituhedron.positroids.enumeration.enumerate_cells"
+  ]
+ },
+ {
+  "id": "thm.oh",
+  "kind": "theorem",
+  "name": "Oh's theorem",
+  "statement": "A positroid is the intersection of the cyclically shifted Schubert matroids of its Grassmann necklace.",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "Oh2011"
+  ],
+  "implemented_by": [
+   "amplituhedron.positroids.oh.bases_from_necklace"
+  ]
+ },
+ {
+  "id": "thm.dimension",
+  "kind": "theorem",
+  "name": "Dimension of a positroid cell",
+  "statement": "The cell of a bounded affine permutation f has dimension k(n-k) minus the length (number of inversions) of f.",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "KnutsonLamSpeyer2013"
+  ],
+  "implemented_by": [
+   "amplituhedron.positroids.affine.AffinePermutation"
+  ]
+ },
+ {
+  "id": "thm.ball",
+  "kind": "theorem",
+  "name": "Topology of the totally non-negative Grassmannian",
+  "statement": "The totally non-negative Grassmannian is homeomorphic to a closed ball.",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "GalashinKarpLam2022"
+  ],
+  "implemented_by": [
+   "amplituhedron.positroids.enumeration.euler_characteristic"
+  ]
+ },
+ {
+  "id": "thm.gale",
+  "kind": "theorem",
+  "name": "Gale evenness",
+  "statement": "An m-subset S is a facet of the cyclic polytope C(n,m) iff any two elements not in S are separated by an even number of elements of S.",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "Gale1963"
+  ],
+  "implemented_by": [
+   "amplituhedron.tree.cyclic_polytope.gale_facets"
+  ]
+ },
+ {
+  "id": "thm.signflip-m1",
+  "kind": "theorem",
+  "name": "Sign-flip description for m = 1",
+  "statement": "A point Y lies in the m = 1 amplituhedron iff the sequence <Y 1>,...,<Y n> has (maximal) sign variation k.",
+  "conditions": "m = 1",
+  "status": "theorem",
+  "references": [
+   "KarpWilliams2019"
+  ],
+  "implemented_by": [
+   "amplituhedron.tree.membership.in_interior"
+  ]
+ },
+ {
+  "id": "thm.signflip-m2",
+  "kind": "theorem",
+  "name": "Sign-flip description for m = 2",
+  "statement": "The m = 2 amplituhedron is the closure of the set where <Y i i+1> > 0, the twisted bracket <Y n 1> is positive and <Y 1 2>,...,<Y 1 n> has exactly k sign flips.",
+  "conditions": "m = 2",
+  "status": "theorem",
+  "references": [
+   "ArkaniHamedThomasTrnka2018",
+   "ParisiShermanBennettWilliams2023"
+  ],
+  "implemented_by": [
+   "amplituhedron.tree.membership.in_interior"
+  ]
+ },
+ {
+  "id": "thm.signflip-m4-necessity",
+  "kind": "theorem",
+  "name": "Sign conditions for m = 4 (necessity)",
+  "statement": "Every point of the m = 4 amplituhedron satisfies <Y i i+1 j j+1> >= 0 (with the twisted sign for wrapping labels) and the sequence <Y 1 2 3 i> has k sign flips.",
+  "conditions": "m = 4",
+  "status": "theorem",
+  "references": [
+   "ArkaniHamedThomasTrnka2018"
+  ],
+  "implemented_by": [
+   "amplituhedron.tree.membership.boundary_brackets"
+  ]
+ },
+ {
+  "id": "conj.signflip-m4",
+  "kind": "conjecture",
+  "name": "Sign-flip description for m = 4 (sufficiency)",
+  "statement": "The sign conditions above characterise the m = 4 amplituhedron.",
+  "conditions": "m = 4",
+  "status": "conjecture",
+  "references": [
+   "ArkaniHamedThomasTrnka2018"
+  ],
+  "implemented_by": [
+   "amplituhedron.tree.membership.membership_report"
+  ]
+ },
+ {
+  "id": "thm.kermit",
+  "kind": "theorem",
+  "name": "Triangulation of the m = 2 amplituhedron",
+  "statement": "The images of the C(n-2,k) cells with rows supported on (1, i_r, i_r+1) tile the m = 2 amplituhedron.",
+  "conditions": "m = 2",
+  "status": "theorem",
+  "references": [
+   "ArkaniHamedThomasTrnka2018",
+   "BaoHe2019",
+   "ParisiShermanBennettWilliams2023"
+  ],
+  "implemented_by": [
+   "amplituhedron.tree.m2_cells.kermit_cells"
+  ]
+ },
+ {
+  "id": "thm.bcfw",
+  "kind": "theorem",
+  "name": "BCFW tilings of the m = 4 amplituhedron",
+  "statement": "Every collection of cells produced by the BCFW recursion tiles the m = 4 amplituhedron; the number of tiles is a Narayana number.",
+  "conditions": "m = 4",
+  "status": "theorem",
+  "references": [
+   "EvenZoharLakrecTessler2021",
+   "EvenZoharEtAl2023"
+  ],
+  "implemented_by": [
+   "amplituhedron.tree.invariants.triangulation_size"
+  ]
+ },
+ {
+  "id": "thm.parity",
+  "kind": "theorem",
+  "name": "Parity duality",
+  "statement": "Tilings of A(n,k,m) and A(n,n-k-m,m) are in bijection for even m.",
+  "conditions": "m even",
+  "status": "theorem",
+  "references": [
+   "GalashinLam2020"
+  ],
+  "implemented_by": [
+   "amplituhedron.tree.parity.triangulation_sizes_match"
+  ]
+ },
+ {
+  "id": "thm.polytope-form",
+  "kind": "theorem",
+  "name": "Canonical form of a convex polytope",
+  "statement": "The canonical function of a convex projective polytope is the sum of the simplex functions of any triangulation and equals the volume of the dual polytope.",
+  "conditions": "k = 1",
+  "status": "theorem",
+  "references": [
+   "ArkaniHamedBaiLam2017"
+  ],
+  "implemented_by": [
+   "amplituhedron.forms.polytope.canonical_function"
+  ]
+ },
+ {
+  "id": "conj.positive-form",
+  "kind": "conjecture",
+  "name": "Positivity of the canonical function",
+  "statement": "The canonical function of the amplituhedron is positive in its interior.",
+  "conditions": "general k, m = 4",
+  "status": "conjecture",
+  "references": [
+   "ArkaniHamedHodgesTrnka2015"
+  ],
+  "implemented_by": [
+   "amplituhedron.forms.validation.positive_inside"
+  ]
+ },
+ {
+  "id": "thm.scott",
+  "kind": "theorem",
+  "name": "Cluster structure of the Grassmannian",
+  "statement": "The homogeneous coordinate ring of Gr(k,n) is a cluster algebra; it is of finite type exactly for k = 2 and for (k,n) in {(3,6),(3,7),(3,8)} up to duality.",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "Scott2006",
+   "FominZelevinsky2002"
+  ],
+  "implemented_by": [
+   "amplituhedron.cluster.rectangles.rectangles_quiver"
+  ]
+ },
+ {
+  "id": "thm.cluster-adjacency-bcfw",
+  "kind": "theorem",
+  "name": "Cluster adjacency for BCFW tiles",
+  "statement": "Facets of BCFW tiles of the m = 4 amplituhedron are cut out by compatible cluster variables of Gr(4,n).",
+  "conditions": "m = 4",
+  "status": "theorem",
+  "references": [
+   "EvenZoharEtAl2023",
+   "EvenZoharEtAl2025"
+  ],
+  "implemented_by": [
+   "amplituhedron.cluster.adjacency.compatible"
+  ]
+ },
+ {
+  "id": "thm.parke-taylor",
+  "kind": "identity",
+  "name": "Parke-Taylor formula",
+  "statement": "The colour-ordered MHV gluon amplitude is <ij>^4 / (<12><23>...<n1>).",
+  "conditions": "tree level",
+  "status": "theorem",
+  "references": [
+   "ParkeTaylor1986",
+   "BerendsGiele1988"
+  ],
+  "implemented_by": [
+   "amplituhedron.physics.parke_taylor.mhv_amplitude"
+  ]
+ },
+ {
+  "id": "thm.kk-bcj",
+  "kind": "identity",
+  "name": "Kleiss-Kuijf and BCJ relations",
+  "statement": "Colour-ordered tree amplitudes satisfy the Kleiss-Kuijf relations and the BCJ relations, leaving (n-3)! independent amplitudes.",
+  "conditions": "tree level",
+  "status": "theorem",
+  "references": [
+   "KleissKuijf1989",
+   "BernCarrascoJohansson2008"
+  ],
+  "implemented_by": [
+   "amplituhedron.physics.identities.bcj_fundamental"
+  ]
+ },
+ {
+  "id": "thm.hodges",
+  "kind": "identity",
+  "name": "Momentum twistors",
+  "statement": "Unconstrained momentum twistors Z_1..Z_n define null momenta that conserve momentum automatically; x_ij^2 = <i-1 i j-1 j> / (<i-1 i><j-1 j>).",
+  "conditions": "",
+  "status": "theorem",
+  "references": [
+   "Hodges2013",
+   "MasonSkinner2009"
+  ],
+  "implemented_by": [
+   "amplituhedron.physics.dual_coordinates.x_squared"
+  ]
+ },
+ {
+  "id": "thm.nmhv",
+  "kind": "identity",
+  "name": "NMHV tree amplitude",
+  "statement": "The NMHV tree superamplitude divided by the MHV amplitude is the sum of R-invariants [1,i,i+1,j,j+1], the canonical function of a cyclic polytope.",
+  "conditions": "k = 1, m = 4",
+  "status": "theorem",
+  "references": [
+   "DrummondHenn2009",
+   "Hodges2013",
+   "ArkaniHamedTrnka2014"
+  ],
+  "implemented_by": [
+   "amplituhedron.physics.r_invariants.nmhv_tree"
+  ]
+ },
+ {
+  "id": "thm.five-term",
+  "kind": "identity",
+  "name": "Five-term relation",
+  "statement": "The Rogers dilogarithm satisfies L(x) + L(y) = L(xy) + L(x(1-y)/(1-xy)) + L(y(1-x)/(1-xy)).",
+  "conditions": "0 < x, y < 1",
+  "status": "theorem",
+  "references": [
+   "Zagier2007"
+  ],
+  "implemented_by": [
+   "amplituhedron.integrals.polylog.five_term_residual"
+  ]
+ }
+]

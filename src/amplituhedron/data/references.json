@@ -1,0 +1,999 @@
+[
+ {
+  "key": "ArkaniHamedTrnka2014",
+  "authors": [
+   "N. Arkani-Hamed",
+   "J. Trnka"
+  ],
+  "title": "The Amplituhedron",
+  "year": 2014,
+  "venue": "JHEP 10 (2014) 030",
+  "arxiv": "1312.2007",
+  "doi": null,
+  "tags": [
+   "amplituhedron",
+   "foundations"
+  ]
+ },
+ {
+  "key": "ArkaniHamedTrnka2014b",
+  "authors": [
+   "N. Arkani-Hamed",
+   "J. Trnka"
+  ],
+  "title": "Into the Amplituhedron",
+  "year": 2014,
+  "venue": "JHEP 12 (2014) 182",
+  "arxiv": "1312.7878",
+  "doi": null,
+  "tags": [
+   "amplituhedron",
+   "loops"
+  ]
+ },
+ {
+  "key": "ArkaniHamedEtAl2016",
+  "authors": [
+   "N. Arkani-Hamed",
+   "J. L. Bourjaily",
+   "F. Cachazo",
+   "A. B. Goncharov",
+   "A. Postnikov",
+   "J. Trnka"
+  ],
+  "title": "Grassmannian Geometry of Scattering Amplitudes",
+  "year": 2016,
+  "venue": "Cambridge University Press (2016); arXiv version titled 'Scattering Amplitudes and the Positive Grassmannian'",
+  "arxiv": "1212.5605",
+  "doi": null,
+  "tags": [
+   "positroids",
+   "on-shell diagrams",
+   "bridges"
+  ]
+ },
+ {
+  "key": "Postnikov2006",
+  "authors": [
+   "A. Postnikov"
+  ],
+  "title": "Total positivity, Grassmannians, and networks",
+  "year": 2006,
+  "venue": "preprint",
+  "arxiv": "math/0609764",
+  "doi": null,
+  "tags": [
+   "positroids",
+   "plabic graphs",
+   "le-diagrams",
+   "necklaces"
+  ]
+ },
+ {
+  "key": "ArkaniHamedBaiLam2017",
+  "authors": [
+   "N. Arkani-Hamed",
+   "Y. Bai",
+   "T. Lam"
+  ],
+  "title": "Positive Geometries and Canonical Forms",
+  "year": 2017,
+  "venue": "JHEP 11 (2017) 039",
+  "arxiv": "1703.04541",
+  "doi": null,
+  "tags": [
+   "canonical forms",
+   "positive geometry"
+  ]
+ },
+ {
+  "key": "ArkaniHamedThomasTrnka2018",
+  "authors": [
+   "N. Arkani-Hamed",
+   "H. Thomas",
+   "J. Trnka"
+  ],
+  "title": "Unwinding the Amplituhedron in Binary",
+  "year": 2018,
+  "venue": "JHEP 01 (2018) 016",
+  "arxiv": "1704.05069",
+  "doi": null,
+  "tags": [
+   "sign flips",
+   "m=1",
+   "m=2",
+   "m=4"
+  ]
+ },
+ {
+  "key": "KarpWilliams2019",
+  "authors": [
+   "S. N. Karp",
+   "L. K. Williams"
+  ],
+  "title": "The m=1 amplituhedron and cyclic hyperplane arrangements",
+  "year": 2019,
+  "venue": "Int. Math. Res. Not. 2019 (5) 1401-1462",
+  "arxiv": "1608.08288",
+  "doi": null,
+  "tags": [
+   "m=1",
+   "sign variation"
+  ]
+ },
+ {
+  "key": "ParisiShermanBennettWilliams2023",
+  "authors": [
+   "M. Parisi",
+   "M. Sherman-Bennett",
+   "L. K. Williams"
+  ],
+  "title": "The m=2 amplituhedron and the hypersimplex: signs, clusters, tilings, Eulerian numbers",
+  "year": 2023,
+  "venue": "Commun. Amer. Math. Soc. 3 (2023) 329-399",
+  "arxiv": "2104.08254",
+  "doi": null,
+  "tags": [
+   "m=2",
+   "tilings",
+   "cluster"
+  ]
+ },
+ {
+  "key": "LukowskiParisiWilliams2023",
+  "authors": [
+   "T. Lukowski",
+   "M. Parisi",
+   "L. K. Williams"
+  ],
+  "title": "The positive tropical Grassmannian, the hypersimplex, and the m=2 amplituhedron",
+  "year": 2023,
+  "venue": "Int. Math. Res. Not. 2023 (19) 16778-16836",
+  "arxiv": "2002.06164",
+  "doi": "10.1093/imrn/rnad010",
+  "tags": [
+   "m=2",
+   "hypersimplex"
+  ]
+ },
+ {
+  "key": "BaoHe2019",
+  "authors": [
+   "H. Bao",
+   "X. He"
+  ],
+  "title": "The m=2 amplituhedron",
+  "year": 2019,
+  "venue": "preprint",
+  "arxiv": "1909.06015",
+  "doi": null,
+  "tags": [
+   "m=2"
+  ]
+ },
+ {
+  "key": "EvenZoharLakrecTessler2021",
+  "authors": [
+   "C. Even-Zohar",
+   "T. Lakrec",
+   "R. J. Tessler"
+  ],
+  "title": "The Amplituhedron BCFW Triangulation",
+  "year": 2025,
+  "venue": "Invent. Math. (2025) 1009-1138",
+  "arxiv": "2112.02703",
+  "doi": "10.1007/s00222-025-01316-1",
+  "tags": [
+   "m=4",
+   "BCFW",
+   "tilings"
+  ]
+ },
+ {
+  "key": "EvenZoharEtAl2023",
+  "authors": [
+   "C. Even-Zohar",
+   "T. Lakrec",
+   "M. Parisi",
+   "M. Sherman-Bennett",
+   "R. Tessler",
+   "L. Williams"
+  ],
+  "title": "Cluster algebras and tilings for the m=4 amplituhedron",
+  "year": 2023,
+  "venue": "preprint",
+  "arxiv": "2310.17727",
+  "doi": null,
+  "tags": [
+   "m=4",
+   "cluster",
+   "tilings"
+  ]
+ },
+ {
+  "key": "EvenZoharEtAl2024",
+  "authors": [
+   "C. Even-Zohar",
+   "T. Lakrec",
+   "M. Parisi",
+   "M. Sherman-Bennett",
+   "R. Tessler",
+   "L. Williams"
+  ],
+  "title": "A cluster of results on amplituhedron tiles",
+  "year": 2024,
+  "venue": "Lett. Math. Phys. 114 (2024) 111",
+  "arxiv": "2402.15568",
+  "doi": "10.1007/s11005-024-01854-4",
+  "tags": [
+   "m=4",
+   "cluster",
+   "tilings"
+  ]
+ },
+ {
+  "key": "EvenZoharEtAl2025",
+  "authors": [
+   "C. Even-Zohar",
+   "T. Lakrec",
+   "M. Parisi",
+   "M. Sherman-Bennett",
+   "R. Tessler",
+   "L. Williams"
+  ],
+  "title": "BCFW tilings and cluster adjacency for the amplituhedron",
+  "year": 2025,
+  "venue": "Proc. Natl. Acad. Sci. USA 122 (2025) e2408572122",
+  "arxiv": "2504.01217",
+  "doi": "10.1073/pnas.2408572122",
+  "tags": [
+   "m=4",
+   "cluster",
+   "tilings"
+  ]
+ },
+ {
+  "key": "KnutsonLamSpeyer2013",
+  "authors": [
+   "A. Knutson",
+   "T. Lam",
+   "D. E. Speyer"
+  ],
+  "title": "Positroid varieties: juggling and geometry",
+  "year": 2013,
+  "venue": "Compos. Math. 149 (2013) 1710-1752",
+  "arxiv": "1111.3660",
+  "doi": null,
+  "tags": [
+   "positroids",
+   "affine permutations"
+  ]
+ },
+ {
+  "key": "Oh2011",
+  "authors": [
+   "S. Oh"
+  ],
+  "title": "Positroids and Schubert matroids",
+  "year": 2011,
+  "venue": "J. Combin. Theory Ser. A 118 (2011) 2426-2435",
+  "arxiv": "0803.1018",
+  "doi": null,
+  "tags": [
+   "positroids",
+   "necklaces"
+  ]
+ },
+ {
+  "key": "Williams2005",
+  "authors": [
+   "L. K. Williams"
+  ],
+  "title": "Enumeration of totally positive Grassmann cells",
+  "year": 2005,
+  "venue": "Adv. Math. 190 (2005) 319-342",
+  "arxiv": "math/0307271",
+  "doi": null,
+  "tags": [
+   "positroids",
+   "enumeration"
+  ]
+ },
+ {
+  "key": "Lam2015",
+  "authors": [
+   "T. Lam"
+  ],
+  "title": "Totally nonnegative Grassmannian and Grassmann polytopes",
+  "year": 2015,
+  "venue": "Current Developments in Mathematics 2014, 51-152",
+  "arxiv": "1506.00603",
+  "doi": null,
+  "tags": [
+   "positroids",
+   "grassmann polytopes"
+  ]
+ },
+ {
+  "key": "Lam2016",
+  "authors": [
+   "T. Lam"
+  ],
+  "title": "Amplituhedron cells and Stanley symmetric functions",
+  "year": 2016,
+  "venue": "Commun. Math. Phys. 343 (2016) 1025-1037",
+  "arxiv": "1408.5531",
+  "doi": null,
+  "tags": [
+   "amplituhedron",
+   "cells"
+  ]
+ },
+ {
+  "key": "Lam2022",
+  "authors": [
+   "T. Lam"
+  ],
+  "title": "An invitation to positive geometries",
+  "year": 2022,
+  "venue": "preprint",
+  "arxiv": "2208.05407",
+  "doi": null,
+  "tags": [
+   "positive geometry",
+   "review"
+  ]
+ },
+ {
+  "key": "GalashinLam2020",
+  "authors": [
+   "P. Galashin",
+   "T. Lam"
+  ],
+  "title": "Parity duality for the amplituhedron",
+  "year": 2020,
+  "venue": "Compos. Math. 156 (2020) 2207-2262",
+  "arxiv": "1805.00600",
+  "doi": null,
+  "tags": [
+   "parity duality",
+   "tilings"
+  ]
+ },
+ {
+  "key": "GalashinKarpLam2022",
+  "authors": [
+   "P. Galashin",
+   "S. N. Karp",
+   "T. Lam"
+  ],
+  "title": "The totally nonnegative Grassmannian is a ball",
+  "year": 2022,
+  "venue": "Adv. Math. 397 (2022) 108123",
+  "arxiv": "1707.02010",
+  "doi": null,
+  "tags": [
+   "positroids",
+   "topology"
+  ]
+ },
+ {
+  "key": "Karp2017",
+  "authors": [
+   "S. N. Karp"
+  ],
+  "title": "Sign variation, the Grassmannian, and total positivity",
+  "year": 2017,
+  "venue": "J. Combin. Theory Ser. A 145 (2017) 308-339",
+  "arxiv": "1503.05622",
+  "doi": null,
+  "tags": [
+   "sign variation"
+  ]
+ },
+ {
+  "key": "KarpWilliamsZhang2020",
+  "authors": [
+   "S. N. Karp",
+   "L. K. Williams",
+   "Y. X. Zhang"
+  ],
+  "title": "Decompositions of amplituhedra",
+  "year": 2020,
+  "venue": "Ann. Inst. Henri Poincare D 7 (2020) 303-363",
+  "arxiv": "1708.09525",
+  "doi": null,
+  "tags": [
+   "m=4",
+   "tilings"
+  ]
+ },
+ {
+  "key": "Lukowski2019",
+  "authors": [
+   "T. Lukowski"
+  ],
+  "title": "On the boundaries of the m=2 amplituhedron",
+  "year": 2022,
+  "venue": "Ann. Inst. Henri Poincaré D 9 (2022) 525-541",
+  "arxiv": "1908.00386",
+  "doi": "10.4171/AIHPD/124",
+  "tags": [
+   "m=2",
+   "boundaries"
+  ]
+ },
+ {
+  "key": "LukowskiMoerman2021",
+  "authors": [
+   "T. Lukowski",
+   "R. Moerman"
+  ],
+  "title": "Boundaries of the amplituhedron with amplituhedronBoundaries",
+  "year": 2021,
+  "venue": "Comput. Phys. Commun. 259 (2021) 107653",
+  "arxiv": "2002.07146",
+  "doi": null,
+  "tags": [
+   "boundaries",
+   "software"
+  ]
+ },
+ {
+  "key": "Bourjaily2012",
+  "authors": [
+   "J. L. Bourjaily"
+  ],
+  "title": "Positroids, Plabic Graphs, and Scattering Amplitudes in Mathematica",
+  "year": 2012,
+  "venue": "preprint",
+  "arxiv": "1212.6974",
+  "doi": null,
+  "tags": [
+   "positroids",
+   "software"
+  ]
+ },
+ {
+  "key": "ArkaniHamedHodgesTrnka2015",
+  "authors": [
+   "N. Arkani-Hamed",
+   "A. Hodges",
+   "J. Trnka"
+  ],
+  "title": "Positive Amplitudes In The Amplituhedron",
+  "year": 2015,
+  "venue": "JHEP 08 (2015) 030",
+  "arxiv": "1412.8478",
+  "doi": null,
+  "tags": [
+   "positivity",
+   "canonical forms"
+  ]
+ },
+ {
+  "key": "MohammadiMoninParisi2021",
+  "authors": [
+   "F. Mohammadi",
+   "L. Monin",
+   "M. Parisi"
+  ],
+  "title": "Triangulations and Canonical Forms of Amplituhedra: a fiber-based approach beyond polytopes",
+  "year": 2021,
+  "venue": "Commun. Math. Phys. 387 (2021) 927-972",
+  "arxiv": "2010.07254",
+  "doi": null,
+  "tags": [
+   "tilings",
+   "canonical forms"
+  ]
+ },
+ {
+  "key": "RanestadSinnTelen2024",
+  "authors": [
+   "K. Ranestad",
+   "R. Sinn",
+   "S. Telen"
+  ],
+  "title": "Adjoints and Canonical Forms of Tree Amplituhedra",
+  "year": 2024,
+  "venue": "Math. Scand. 130 (2024) 433-466",
+  "arxiv": "2402.06527",
+  "doi": "10.7146/math.scand.a-149816",
+  "tags": [
+   "adjoint",
+   "canonical forms"
+  ]
+ },
+ {
+  "key": "FerroLukowski2021",
+  "authors": [
+   "L. Ferro",
+   "T. Lukowski"
+  ],
+  "title": "Amplituhedra, and beyond",
+  "year": 2021,
+  "venue": "J. Phys. A 54 (2021) 033001",
+  "arxiv": "2007.04342",
+  "doi": null,
+  "tags": [
+   "review"
+  ]
+ },
+ {
+  "key": "HerrmannTrnka2022",
+  "authors": [
+   "E. Herrmann",
+   "J. Trnka"
+  ],
+  "title": "The SAGEX Review on Scattering Amplitudes, Chapter 7: Positive Geometry of Scattering Amplitudes",
+  "year": 2022,
+  "venue": "J. Phys. A 55 (2022) 443008",
+  "arxiv": "2203.13018",
+  "doi": null,
+  "tags": [
+   "review"
+  ]
+ },
+ {
+  "key": "Hodges2013",
+  "authors": [
+   "A. Hodges"
+  ],
+  "title": "Eliminating spurious poles from gauge-theoretic amplitudes",
+  "year": 2013,
+  "venue": "JHEP 05 (2013) 135",
+  "arxiv": "0905.1473",
+  "doi": null,
+  "tags": [
+   "momentum twistors"
+  ]
+ },
+ {
+  "key": "MasonSkinner2009",
+  "authors": [
+   "L. Mason",
+   "D. Skinner"
+  ],
+  "title": "Dual Superconformal Invariance, Momentum Twistors and Grassmannians",
+  "year": 2009,
+  "venue": "JHEP 11 (2009) 045",
+  "arxiv": "0909.0250",
+  "doi": null,
+  "tags": [
+   "momentum twistors"
+  ]
+ },
+ {
+  "key": "ParkeTaylor1986",
+  "authors": [
+   "S. J. Parke",
+   "T. R. Taylor"
+  ],
+  "title": "An amplitude for n gluon scattering",
+  "year": 1986,
+  "venue": "Phys. Rev. Lett. 56 (1986) 2459",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "MHV",
+   "amplitudes"
+  ]
+ },
+ {
+  "key": "BerendsGiele1988",
+  "authors": [
+   "F. A. Berends",
+   "W. T. Giele"
+  ],
+  "title": "Recursive calculations for processes with n gluons",
+  "year": 1988,
+  "venue": "Nucl. Phys. B 306 (1988) 759-808",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "recursion",
+   "amplitudes"
+  ]
+ },
+ {
+  "key": "ManganoParkeXu1988",
+  "authors": [
+   "M. Mangano",
+   "S. Parke",
+   "Z. Xu"
+  ],
+  "title": "Duality and multi-gluon scattering",
+  "year": 1988,
+  "venue": "Nucl. Phys. B 298 (1988) 653-672",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "NMHV",
+   "amplitudes"
+  ]
+ },
+ {
+  "key": "KleissKuijf1989",
+  "authors": [
+   "R. Kleiss",
+   "H. Kuijf"
+  ],
+  "title": "Multigluon cross sections and 5-jet production at hadron colliders",
+  "year": 1989,
+  "venue": "Nucl. Phys. B 312 (1989) 616-644",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "identities"
+  ]
+ },
+ {
+  "key": "BernCarrascoJohansson2008",
+  "authors": [
+   "Z. Bern",
+   "J. J. M. Carrasco",
+   "H. Johansson"
+  ],
+  "title": "New Relations for Gauge-Theory Amplitudes",
+  "year": 2008,
+  "venue": "Phys. Rev. D 78 (2008) 085011",
+  "arxiv": "0805.3993",
+  "doi": null,
+  "tags": [
+   "identities",
+   "BCJ"
+  ]
+ },
+ {
+  "key": "BrittoCachazoFeng2005",
+  "authors": [
+   "R. Britto",
+   "F. Cachazo",
+   "B. Feng"
+  ],
+  "title": "New recursion relations for tree amplitudes of gluons",
+  "year": 2005,
+  "venue": "Nucl. Phys. B 715 (2005) 499-522",
+  "arxiv": "hep-th/0412308",
+  "doi": null,
+  "tags": [
+   "BCFW",
+   "recursion"
+  ]
+ },
+ {
+  "key": "BrittoCachazoFengWitten2005",
+  "authors": [
+   "R. Britto",
+   "F. Cachazo",
+   "B. Feng",
+   "E. Witten"
+  ],
+  "title": "Direct proof of tree-level recursion relation in Yang-Mills theory",
+  "year": 2005,
+  "venue": "Phys. Rev. Lett. 94 (2005) 181602",
+  "arxiv": "hep-th/0501052",
+  "doi": null,
+  "tags": [
+   "BCFW",
+   "recursion"
+  ]
+ },
+ {
+  "key": "Dixon1996",
+  "authors": [
+   "L. J. Dixon"
+  ],
+  "title": "Calculating scattering amplitudes efficiently",
+  "year": 1996,
+  "venue": "TASI 1995 lectures",
+  "arxiv": "hep-ph/9601359",
+  "doi": null,
+  "tags": [
+   "review",
+   "spinor helicity"
+  ]
+ },
+ {
+  "key": "ElvangHuang2015",
+  "authors": [
+   "H. Elvang",
+   "Y.-t. Huang"
+  ],
+  "title": "Scattering Amplitudes in Gauge Theory and Gravity",
+  "year": 2015,
+  "venue": "Cambridge University Press (2015); arXiv version titled 'Scattering Amplitudes'",
+  "arxiv": "1308.1697",
+  "doi": null,
+  "tags": [
+   "review",
+   "textbook"
+  ]
+ },
+ {
+  "key": "DrummondHennKorchemskySokatchev2010",
+  "authors": [
+   "J. M. Drummond",
+   "J. Henn",
+   "G. P. Korchemsky",
+   "E. Sokatchev"
+  ],
+  "title": "Dual superconformal symmetry of scattering amplitudes in N=4 super-Yang-Mills theory",
+  "year": 2010,
+  "venue": "Nucl. Phys. B 828 (2010) 317-374",
+  "arxiv": "0807.1095",
+  "doi": null,
+  "tags": [
+   "dual conformal",
+   "R-invariants"
+  ]
+ },
+ {
+  "key": "DrummondHenn2009",
+  "authors": [
+   "J. M. Drummond",
+   "J. M. Henn"
+  ],
+  "title": "All tree-level amplitudes in N=4 SYM",
+  "year": 2009,
+  "venue": "JHEP 04 (2009) 018",
+  "arxiv": "0808.2475",
+  "doi": null,
+  "tags": [
+   "R-invariants",
+   "trees"
+  ]
+ },
+ {
+  "key": "ArkaniHamedEtAl2011",
+  "authors": [
+   "N. Arkani-Hamed",
+   "J. L. Bourjaily",
+   "F. Cachazo",
+   "S. Caron-Huot",
+   "J. Trnka"
+  ],
+  "title": "The All-Loop Integrand For Scattering Amplitudes in Planar N=4 SYM",
+  "year": 2011,
+  "venue": "JHEP 01 (2011) 041",
+  "arxiv": "1008.2958",
+  "doi": null,
+  "tags": [
+   "loops",
+   "integrand"
+  ]
+ },
+ {
+  "key": "FominZelevinsky2002",
+  "authors": [
+   "S. Fomin",
+   "A. Zelevinsky"
+  ],
+  "title": "Cluster algebras I: Foundations",
+  "year": 2002,
+  "venue": "J. Amer. Math. Soc. 15 (2002) 497-529",
+  "arxiv": "math/0104151",
+  "doi": null,
+  "tags": [
+   "cluster"
+  ]
+ },
+ {
+  "key": "Scott2006",
+  "authors": [
+   "J. S. Scott"
+  ],
+  "title": "Grassmannians and cluster algebras",
+  "year": 2006,
+  "venue": "Proc. London Math. Soc. 92 (2006) 345-380",
+  "arxiv": "math/0311148",
+  "doi": null,
+  "tags": [
+   "cluster",
+   "grassmannian"
+  ]
+ },
+ {
+  "key": "GoldenEtAl2014",
+  "authors": [
+   "J. Golden",
+   "A. B. Goncharov",
+   "M. Spradlin",
+   "C. Vergu",
+   "A. Volovich"
+  ],
+  "title": "Motivic Amplitudes and Cluster Coordinates",
+  "year": 2014,
+  "venue": "JHEP 01 (2014) 091",
+  "arxiv": "1305.1617",
+  "doi": null,
+  "tags": [
+   "cluster",
+   "symbols"
+  ]
+ },
+ {
+  "key": "DrummondFosterGurdogan2018",
+  "authors": [
+   "J. Drummond",
+   "J. Foster",
+   "O. Gurdogan"
+  ],
+  "title": "Cluster adjacency properties of scattering amplitudes in N=4 supersymmetric Yang-Mills theory",
+  "year": 2018,
+  "venue": "Phys. Rev. Lett. 120 (2018) 161601",
+  "arxiv": "1710.10953",
+  "doi": null,
+  "tags": [
+   "cluster adjacency"
+  ]
+ },
+ {
+  "key": "GoncharovEtAl2010",
+  "authors": [
+   "A. B. Goncharov",
+   "M. Spradlin",
+   "C. Vergu",
+   "A. Volovich"
+  ],
+  "title": "Classical Polylogarithms for Amplitudes and Wilson Loops",
+  "year": 2010,
+  "venue": "Phys. Rev. Lett. 105 (2010) 151605",
+  "arxiv": "1006.5703",
+  "doi": null,
+  "tags": [
+   "symbols",
+   "polylogarithms"
+  ]
+ },
+ {
+  "key": "Zagier2007",
+  "authors": [
+   "D. Zagier"
+  ],
+  "title": "The dilogarithm function",
+  "year": 2007,
+  "venue": "Frontiers in Number Theory, Physics, and Geometry II, Springer (2007) 3-65",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "polylogarithms",
+   "dilogarithm"
+  ]
+ },
+ {
+  "key": "Henn2013",
+  "authors": [
+   "J. M. Henn"
+  ],
+  "title": "Multiloop integrals in dimensional regularization made simple",
+  "year": 2013,
+  "venue": "Phys. Rev. Lett. 110 (2013) 251601",
+  "arxiv": "1304.1806",
+  "doi": null,
+  "tags": [
+   "differential equations"
+  ]
+ },
+ {
+  "key": "UsyukinaDavydychev1993",
+  "authors": [
+   "N. I. Usyukina",
+   "A. I. Davydychev"
+  ],
+  "title": "An approach to the evaluation of three- and four-point ladder diagrams",
+  "year": 1993,
+  "venue": "Phys. Lett. B 298 (1993) 363-370",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "box function"
+  ]
+ },
+ {
+  "key": "ChetyrkinTkachov1981",
+  "authors": [
+   "K. G. Chetyrkin",
+   "F. V. Tkachov"
+  ],
+  "title": "Integration by parts: the algorithm to calculate beta-functions in 4 loops",
+  "year": 1981,
+  "venue": "Nucl. Phys. B 192 (1981) 159-204",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "IBP"
+  ]
+ },
+ {
+  "key": "Landau1959",
+  "authors": [
+   "L. D. Landau"
+  ],
+  "title": "On analytic properties of vertex parts in quantum field theory",
+  "year": 1959,
+  "venue": "Nucl. Phys. 13 (1959) 181-192",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "Landau equations"
+  ]
+ },
+ {
+  "key": "DennenSpradlinVolovich2016",
+  "authors": [
+   "T. Dennen",
+   "M. Spradlin",
+   "A. Volovich"
+  ],
+  "title": "Landau Singularities and Symbology: One- and Two-loop MHV Amplitudes in SYM Theory",
+  "year": 2016,
+  "venue": "JHEP 03 (2016) 069",
+  "arxiv": "1512.07909",
+  "doi": null,
+  "tags": [
+   "Landau equations",
+   "symbols"
+  ]
+ },
+ {
+  "key": "Gale1963",
+  "authors": [
+   "D. Gale"
+  ],
+  "title": "Neighborly and cyclic polytopes",
+  "year": 1963,
+  "venue": "Proc. Sympos. Pure Math. 7 (1963) 225-232",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "cyclic polytopes"
+  ]
+ },
+ {
+  "key": "Warren1996",
+  "authors": [
+   "J. Warren"
+  ],
+  "title": "Barycentric coordinates for convex polytopes",
+  "year": 1996,
+  "venue": "Adv. Comput. Math. 6 (1996) 97-108",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "adjoint"
+  ]
+ },
+ {
+  "key": "GascaPena1992",
+  "authors": [
+   "M. Gasca",
+   "J. M. Pena"
+  ],
+  "title": "Total positivity and Neville elimination",
+  "year": 1992,
+  "venue": "Linear Algebra Appl. 165 (1992) 25-44",
+  "arxiv": null,
+  "doi": null,
+  "tags": [
+   "total positivity"
+  ]
+ },
+ {
+  "key": "SpeyerWilliams2005",
+  "authors": [
+   "D. Speyer",
+   "L. Williams"
+  ],
+  "title": "The tropical totally positive Grassmannian",
+  "year": 2005,
+  "venue": "J. Algebraic Combin. 22 (2005) 189-210",
+  "arxiv": "math/0312297",
+  "doi": null,
+  "tags": [
+   "tropical",
+   "positivity"
+  ]
+ }
+]

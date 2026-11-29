@@ -1,0 +1,346 @@
+{
+ "k": 1,
+ "n": 3,
+ "f_vector": [
+  3,
+  3,
+  1
+ ],
+ "records": [
+  {
+   "affine": [
+    2,
+    3,
+    4
+   ],
+   "one_line": [
+    2,
+    3,
+    1
+   ],
+   "loops": [],
+   "coloops": [],
+   "dimension": 2,
+   "necklace": [
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "le_diagram": [
+    [
+     1,
+     1
+    ]
+   ],
+   "bridges": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "boundaries": [
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     2,
+     4,
+     3
+    ],
+    [
+     3,
+     2,
+     4
+    ]
+   ],
+   "num_bases": 3
+  },
+  {
+   "affine": [
+    1,
+    3,
+    5
+   ],
+   "one_line": [
+    1,
+    3,
+    2
+   ],
+   "loops": [
+    1
+   ],
+   "coloops": [],
+   "dimension": 1,
+   "necklace": [
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "le_diagram": [
+    [
+     1
+    ]
+   ],
+   "bridges": [
+    [
+     2,
+     3
+    ]
+   ],
+   "boundaries": [
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     5,
+     3
+    ]
+   ],
+   "num_bases": 2
+  },
+  {
+   "affine": [
+    2,
+    4,
+    3
+   ],
+   "one_line": [
+    2,
+    1,
+    3
+   ],
+   "loops": [
+    3
+   ],
+   "coloops": [],
+   "dimension": 1,
+   "necklace": [
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ],
+   "le_diagram": [
+    [
+     0,
+     1
+    ]
+   ],
+   "bridges": [
+    [
+     1,
+     2
+    ]
+   ],
+   "boundaries": [
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     4,
+     2,
+     3
+    ]
+   ],
+   "num_bases": 2
+  },
+  {
+   "affine": [
+    3,
+    2,
+    4
+   ],
+   "one_line": [
+    3,
+    2,
+    1
+   ],
+   "loops": [
+    2
+   ],
+   "coloops": [],
+   "dimension": 1,
+   "necklace": [
+    [
+     1
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "le_diagram": [
+    [
+     1,
+     0
+    ]
+   ],
+   "bridges": [
+    [
+     1,
+     3
+    ]
+   ],
+   "boundaries": [
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     4,
+     2,
+     3
+    ]
+   ],
+   "num_bases": 2
+  },
+  {
+   "affine": [
+    1,
+    2,
+    6
+   ],
+   "one_line": [
+    1,
+    2,
+    3
+   ],
+   "loops": [
+    1,
+    2
+   ],
+   "coloops": [
+    3
+   ],
+   "dimension": 0,
+   "necklace": [
+    [
+     3
+    ],
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "le_diagram": [
+    []
+   ],
+   "bridges": [],
+   "boundaries": [],
+   "num_bases": 1
+  },
+  {
+   "affine": [
+    1,
+    5,
+    3
+   ],
+   "one_line": [
+    1,
+    2,
+    3
+   ],
+   "loops": [
+    1,
+    3
+   ],
+   "coloops": [
+    2
+   ],
+   "dimension": 0,
+   "necklace": [
+    [
+     2
+    ],
+    [
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "le_diagram": [
+    [
+     0
+    ]
+   ],
+   "bridges": [],
+   "boundaries": [],
+   "num_bases": 1
+  },
+  {
+   "affine": [
+    4,
+    2,
+    3
+   ],
+   "one_line": [
+    1,
+    2,
+    3
+   ],
+   "loops": [
+    2,
+    3
+   ],
+   "coloops": [
+    1
+   ],
+   "dimension": 0,
+   "necklace": [
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1
+    ]
+   ],
+   "le_diagram": [
+    [
+     0,
+     0
+    ]
+   ],
+   "bridges": [],
+   "boundaries": [],
+   "num_bases": 1
+  }
+ ],
+ "sha256": "905f82b3ccd7daa19ed6aea69fb5047c7ea3a05bdefd2717c7861db3707f774a"
+}

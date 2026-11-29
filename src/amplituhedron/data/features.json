@@ -1,0 +1,752 @@
+[
+ {
+  "id": "C1",
+  "kind": "core",
+  "category": "Core",
+  "title": "Positive Grassmannian explorer"
+ },
+ {
+  "id": "C2",
+  "kind": "core",
+  "category": "Core",
+  "title": "Interactive geometry explorer"
+ },
+ {
+  "id": "C3",
+  "kind": "core",
+  "category": "Core",
+  "title": "Canonical form engine"
+ },
+ {
+  "id": "C4",
+  "kind": "core",
+  "category": "Core",
+  "title": "Numerical verification laboratory"
+ },
+ {
+  "id": "R01",
+  "kind": "research",
+  "category": "A · Grassmannian computation",
+  "title": "Exact Grassmannian arithmetic"
+ },
+ {
+  "id": "R02",
+  "kind": "research",
+  "category": "A · Grassmannian computation",
+  "title": "Plücker coordinate engine"
+ },
+ {
+  "id": "R03",
+  "kind": "research",
+  "category": "A · Grassmannian computation",
+  "title": "Grassmannian coordinate transformations"
+ },
+ {
+  "id": "R04",
+  "kind": "research",
+  "category": "A · Grassmannian computation",
+  "title": "Positive matrix parameterisation library"
+ },
+ {
+  "id": "R05",
+  "kind": "research",
+  "category": "A · Grassmannian computation",
+  "title": "Grassmannian dimension analyser"
+ },
+ {
+  "id": "R06",
+  "kind": "research",
+  "category": "A · Grassmannian computation",
+  "title": "Positivity boundary detector"
+ },
+ {
+  "id": "R07",
+  "kind": "research",
+  "category": "A · Grassmannian computation",
+  "title": "Positivity stability analyser"
+ },
+ {
+  "id": "R08",
+  "kind": "research",
+  "category": "A · Grassmannian computation",
+  "title": "Grassmannian sampling engine"
+ },
+ {
+  "id": "R09",
+  "kind": "research",
+  "category": "B · Positroids and combinatorics",
+  "title": "Positroid cell enumerator"
+ },
+ {
+  "id": "R10",
+  "kind": "research",
+  "category": "B · Positroids and combinatorics",
+  "title": "Decorated permutation engine"
+ },
+ {
+  "id": "R11",
+  "kind": "research",
+  "category": "B · Positroids and combinatorics",
+  "title": "Grassmann necklace generator"
+ },
+ {
+  "id": "R12",
+  "kind": "research",
+  "category": "B · Positroids and combinatorics",
+  "title": "Positroid graph visualiser"
+ },
+ {
+  "id": "R13",
+  "kind": "research",
+  "category": "B · Positroids and combinatorics",
+  "title": "Cell dimension calculator"
+ },
+ {
+  "id": "R14",
+  "kind": "research",
+  "category": "B · Positroids and combinatorics",
+  "title": "Cell boundary relationship graph"
+ },
+ {
+  "id": "R15",
+  "kind": "research",
+  "category": "B · Positroids and combinatorics",
+  "title": "Combinatorial equivalence detector"
+ },
+ {
+  "id": "R16",
+  "kind": "research",
+  "category": "B · Positroids and combinatorics",
+  "title": "Plabic graph laboratory"
+ },
+ {
+  "id": "R17",
+  "kind": "research",
+  "category": "C · Amplituhedron geometry",
+  "title": "High-dimensional projection engine"
+ },
+ {
+  "id": "R18",
+  "kind": "research",
+  "category": "C · Amplituhedron geometry",
+  "title": "Geometric dimension analyser"
+ },
+ {
+  "id": "R19",
+  "kind": "research",
+  "category": "C · Amplituhedron geometry",
+  "title": "Boundary stratification explorer"
+ },
+ {
+  "id": "R20",
+  "kind": "research",
+  "category": "C · Amplituhedron geometry",
+  "title": "Geometric configuration comparison"
+ },
+ {
+  "id": "R21",
+  "kind": "research",
+  "category": "C · Amplituhedron geometry",
+  "title": "External data sensitivity analyser"
+ },
+ {
+  "id": "R22",
+  "kind": "research",
+  "category": "C · Amplituhedron geometry",
+  "title": "Degeneration and limit explorer"
+ },
+ {
+  "id": "R23",
+  "kind": "research",
+  "category": "C · Amplituhedron geometry",
+  "title": "Convexity and positivity diagnostics"
+ },
+ {
+  "id": "R24",
+  "kind": "research",
+  "category": "C · Amplituhedron geometry",
+  "title": "Geometric invariant calculator"
+ },
+ {
+  "id": "R25",
+  "kind": "research",
+  "category": "D · Canonical forms and amplitudes",
+  "title": "Symbolic differential form algebra"
+ },
+ {
+  "id": "R26",
+  "kind": "research",
+  "category": "D · Canonical forms and amplitudes",
+  "title": "Residue computation engine"
+ },
+ {
+  "id": "R27",
+  "kind": "research",
+  "category": "D · Canonical forms and amplitudes",
+  "title": "Canonical form boundary validator"
+ },
+ {
+  "id": "R28",
+  "kind": "research",
+  "category": "D · Canonical forms and amplitudes",
+  "title": "Scattering amplitude benchmark library"
+ },
+ {
+  "id": "R29",
+  "kind": "research",
+  "category": "D · Canonical forms and amplitudes",
+  "title": "Momentum twistor utilities"
+ },
+ {
+  "id": "R30",
+  "kind": "research",
+  "category": "D · Canonical forms and amplitudes",
+  "title": "Kinematic configuration validator"
+ },
+ {
+  "id": "R31",
+  "kind": "research",
+  "category": "D · Canonical forms and amplitudes",
+  "title": "Symbolic amplitude simplifier"
+ },
+ {
+  "id": "R32",
+  "kind": "research",
+  "category": "D · Canonical forms and amplitudes",
+  "title": "Amplitude identity verification"
+ },
+ {
+  "id": "R33",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Arbitrary-precision computation engine"
+ },
+ {
+  "id": "R34",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Numerical conditioning analyser"
+ },
+ {
+  "id": "R35",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Error propagation framework"
+ },
+ {
+  "id": "R36",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Adaptive precision controller"
+ },
+ {
+  "id": "R37",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Independent algorithm cross-validation"
+ },
+ {
+  "id": "R38",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Reproducible random experiment engine"
+ },
+ {
+  "id": "R39",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Large-scale parameter sweep engine"
+ },
+ {
+  "id": "R40",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Parallel computation framework"
+ },
+ {
+  "id": "R41",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Computational complexity profiler"
+ },
+ {
+  "id": "R42",
+  "kind": "research",
+  "category": "E · Numerical research",
+  "title": "Numerical degeneracy detector"
+ },
+ {
+  "id": "R43",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Mathematical conjecture notebook"
+ },
+ {
+  "id": "R44",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Automated mathematical property testing"
+ },
+ {
+  "id": "R45",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Symbolic-to-numerical verification bridge"
+ },
+ {
+  "id": "R46",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Mathematical reference database"
+ },
+ {
+  "id": "R47",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Research experiment registry"
+ },
+ {
+  "id": "R48",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Automated research report generator"
+ },
+ {
+  "id": "R49",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Literature and citation manager"
+ },
+ {
+  "id": "R50",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Research reproducibility manager"
+ },
+ {
+  "id": "R51",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Algorithm comparison dashboard"
+ },
+ {
+  "id": "R52",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Interactive mathematical documentation"
+ },
+ {
+  "id": "R53",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Plugin architecture"
+ },
+ {
+  "id": "R54",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Benchmark and regression suite"
+ },
+ {
+  "id": "R55",
+  "kind": "research",
+  "category": "F · Research discovery and software",
+  "title": "Research collaboration and export system"
+ },
+ {
+  "id": "AI01",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Unified chat client for Anthropic, OpenAI, xAI and OpenAI-compatible endpoints"
+ },
+ {
+  "id": "AI02",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Provider auto-detection and explicit selection"
+ },
+ {
+  "id": "AI03",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Model discovery and automatic default-model resolution"
+ },
+ {
+  "id": "AI04",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Deterministic offline mock with record/replay cassettes"
+ },
+ {
+  "id": "AI05",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Streaming responses with incremental callbacks"
+ },
+ {
+  "id": "AI06",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Retry, back-off, rate-limit and timeout handling"
+ },
+ {
+  "id": "AI07",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Token and cost accounting with hard budgets"
+ },
+ {
+  "id": "AI08",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Content-addressed response cache"
+ },
+ {
+  "id": "AI09",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Provider fallback chain"
+ },
+ {
+  "id": "AI10",
+  "kind": "ai",
+  "category": "A · Provider layer",
+  "title": "Secret hygiene: key redaction and .env loading"
+ },
+ {
+  "id": "AI11",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "Tool registry exporting lab functions as JSON-schema tools"
+ },
+ {
+  "id": "AI12",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "Multi-step tool-calling agent loop"
+ },
+ {
+  "id": "AI13",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "Structured-output validation with automatic repair"
+ },
+ {
+  "id": "AI14",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "Versioned, hashed prompt template registry"
+ },
+ {
+  "id": "AI15",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "Verification-first guardrail for numerical and mathematical claims"
+ },
+ {
+  "id": "AI16",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "Epistemic status labels on every AI output"
+ },
+ {
+  "id": "AI17",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "AI transcript logging into the experiment registry"
+ },
+ {
+  "id": "AI18",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "Compact context builder for mathematical objects"
+ },
+ {
+  "id": "AI19",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "Retrieval over references, theorems and documentation"
+ },
+ {
+  "id": "AI20",
+  "kind": "ai",
+  "category": "B · Tools and grounded reasoning",
+  "title": "Citation-grounded answering with unknown-citation rejection"
+ },
+ {
+  "id": "AI21",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Natural-language to verified computation (ask the lab)"
+ },
+ {
+  "id": "AI22",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Mathematical object explainer"
+ },
+ {
+  "id": "AI23",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Canonical form and singularity explainer"
+ },
+ {
+  "id": "AI24",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Derivation narrator from computation provenance"
+ },
+ {
+  "id": "AI25",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Notation and convention translator"
+ },
+ {
+  "id": "AI26",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "LaTeX writer with structural lint"
+ },
+ {
+  "id": "AI27",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Conjecture generator with attached falsification tests"
+ },
+ {
+  "id": "AI28",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Counterexample hunter"
+ },
+ {
+  "id": "AI29",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Proof-sketch critic"
+ },
+ {
+  "id": "AI30",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Literature question answering"
+ },
+ {
+  "id": "AI31",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Related-work recommender"
+ },
+ {
+  "id": "AI32",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Experiment planner (what to compute next)"
+ },
+ {
+  "id": "AI33",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Parameter sweep designer with compute limits"
+ },
+ {
+  "id": "AI34",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Experiment result summariser"
+ },
+ {
+  "id": "AI35",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Numerical anomaly explainer"
+ },
+ {
+  "id": "AI36",
+  "kind": "ai",
+  "category": "C · Research copilots",
+  "title": "Identity checker from natural language or LaTeX"
+ },
+ {
+  "id": "AI37",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "Research report narrator"
+ },
+ {
+  "id": "AI38",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "Abstract and title generator"
+ },
+ {
+  "id": "AI39",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "Figure caption writer"
+ },
+ {
+  "id": "AI40",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "Alt-text generator"
+ },
+ {
+  "id": "AI41",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "Glossary tutor at selectable level"
+ },
+ {
+  "id": "AI42",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "Quiz generator with computed answer keys"
+ },
+ {
+  "id": "AI43",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "Socratic tutor mode"
+ },
+ {
+  "id": "AI44",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "API usage helper"
+ },
+ {
+  "id": "AI45",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "Error diagnostician"
+ },
+ {
+  "id": "AI46",
+  "kind": "ai",
+  "category": "D · Writing, documentation and teaching",
+  "title": "Notebook assistant magics"
+ },
+ {
+  "id": "AI47",
+  "kind": "ai",
+  "category": "E · Code and extension",
+  "title": "Plugin scaffolder"
+ },
+ {
+  "id": "AI48",
+  "kind": "ai",
+  "category": "E · Code and extension",
+  "title": "Property-test suggester"
+ },
+ {
+  "id": "AI49",
+  "kind": "ai",
+  "category": "E · Code and extension",
+  "title": "Code-to-mathematics explainer"
+ },
+ {
+  "id": "AI50",
+  "kind": "ai",
+  "category": "E · Code and extension",
+  "title": "Restricted sandbox for generated snippets"
+ },
+ {
+  "id": "AI51",
+  "kind": "ai",
+  "category": "E · Code and extension",
+  "title": "Benchmark regression triage"
+ },
+ {
+  "id": "AI52",
+  "kind": "ai",
+  "category": "E · Code and extension",
+  "title": "Computer-algebra translation assistant"
+ },
+ {
+  "id": "AI53",
+  "kind": "ai",
+  "category": "F · Machine-learning research tools",
+  "title": "Integer-sequence and closed-form guesser"
+ },
+ {
+  "id": "AI54",
+  "kind": "ai",
+  "category": "F · Machine-learning research tools",
+  "title": "Symbolic expression clustering"
+ },
+ {
+  "id": "AI55",
+  "kind": "ai",
+  "category": "F · Machine-learning research tools",
+  "title": "Amplituhedron membership surrogate classifier"
+ },
+ {
+  "id": "AI56",
+  "kind": "ai",
+  "category": "F · Machine-learning research tools",
+  "title": "Boundary proximity regressor"
+ },
+ {
+  "id": "AI57",
+  "kind": "ai",
+  "category": "F · Machine-learning research tools",
+  "title": "Sweep anomaly detection"
+ },
+ {
+  "id": "AI58",
+  "kind": "ai",
+  "category": "F · Machine-learning research tools",
+  "title": "Dimensionality reduction with projection disclosure"
+ },
+ {
+  "id": "AI59",
+  "kind": "ai",
+  "category": "F · Machine-learning research tools",
+  "title": "Active boundary seeker"
+ },
+ {
+  "id": "AI60",
+  "kind": "ai",
+  "category": "F · Machine-learning research tools",
+  "title": "Sparse relation discovery between invariants"
+ },
+ {
+  "id": "AI61",
+  "kind": "ai",
+  "category": "G · AI-native interfaces",
+  "title": "Model Context Protocol server"
+ },
+ {
+  "id": "AI62",
+  "kind": "ai",
+  "category": "G · AI-native interfaces",
+  "title": "llms.txt and machine-readable capability manifest"
+ },
+ {
+  "id": "AI63",
+  "kind": "ai",
+  "category": "G · AI-native interfaces",
+  "title": "Dashboard chat panel"
+ },
+ {
+  "id": "AI64",
+  "kind": "ai",
+  "category": "G · AI-native interfaces",
+  "title": "AI command-line interface"
+ },
+ {
+  "id": "AI65",
+  "kind": "ai",
+  "category": "G · AI-native interfaces",
+  "title": "AI REST endpoints"
+ },
+ {
+  "id": "AI66",
+  "kind": "ai",
+  "category": "G · AI-native interfaces",
+  "title": "Planner-executor-verifier-reporter research workflow"
+ }
+]

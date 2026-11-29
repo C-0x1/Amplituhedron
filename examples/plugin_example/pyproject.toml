@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "amp-example-plugin"
+version = "0.1.0"
+description = "Example Amplituhedron plugin: a Laplace-expansion determinant and a cross-check task."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["amplituhedron>=0.1.0"]
+
+[project.entry-points."amplituhedron.plugins"]
+amp-example = "amp_example_plugin"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["amp_example_plugin.py"]
