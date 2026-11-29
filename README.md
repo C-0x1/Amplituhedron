@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/OWNER/Amplituhedron/actions/workflows/ci.yml"><img src="https://github.com/OWNER/Amplituhedron/actions/workflows/ci.yml/badge.svg" alt="Workflow status"></a>
+  <a href="https://github.com/C-0x1/Amplituhedron/actions/workflows/ci.yml"><img src="https://github.com/C-0x1/Amplituhedron/actions/workflows/ci.yml/badge.svg" alt="Workflow status"></a>
   <img src="https://img.shields.io/badge/python-3.11%20to%203.14-1F5BFF?labelColor=0A1430" alt="Python 3.11 to 3.14">
   <img src="https://img.shields.io/badge/licence-MIT-22D3EE?labelColor=0A1430" alt="Licence: MIT">
   <img src="https://img.shields.io/badge/arithmetic-exact-1F5BFF?labelColor=0A1430" alt="Exact arithmetic">
@@ -107,7 +107,7 @@ On Ubuntu 24.04 or newer:
 
 ```bash
 sudo apt-get update && sudo apt-get install -y python3-venv python3-pip git
-git clone https://github.com/OWNER/Amplituhedron.git
+git clone https://github.com/C-0x1/Amplituhedron.git
 cd Amplituhedron
 python3 -m venv .venv && source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -898,7 +898,7 @@ If you use the laboratory in your research, please cite it. The file [`CITATION.
   author  = {{The Amplituhedron Authors}},
   year    = {2026},
   version = {0.1.0},
-  url     = {https://github.com/OWNER/Amplituhedron}
+  url     = {https://github.com/C-0x1/Amplituhedron}
 }
 ```
 
